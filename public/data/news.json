@@ -1,105 +1,275 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "id": "53k0pf",
-      "title": "なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ",
-      "url": "https://kei-1010.hatenablog.com/entry/2026/11/27/133416",
+      "id": "h9rqt4",
+      "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "mf3oan",
-      "title": "｢もう管理職はいらない｣　震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/",
+      "id": "md0buc",
+      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+      "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "csoaqu",
-      "title": "ノンフライヤーはからあげだけじゃない　夕飯作りラクにしてくれるかも",
-      "url": "https://kaden.watch.impress.co.jp/docs/column/iikoto/2160002.html",
+      "id": "jt8n5j",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "2ly4la",
-      "title": "シンプルな構文で美しい図を自動生成する「D2」が進化、非営利化で独自レイアウトエンジンもオープンソース化",
-      "url": "https://gigazine.net/news/20261127-d2/",
+      "id": "fsvqbv",
+      "title": "リファクタリング再入門 - AI時代の価値考察",
+      "url": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "89nape",
-      "title": "「日本語で」と書いても AI が英語に戻るので、Stop フックで止めた",
-      "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
+      "id": "i97wj6",
+      "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
+      "url": "https://togetter.com/li/2776106",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "1z3pby",
-      "title": "AWSのAI-DLC v2に学ぶ AIにドメイン境界を守らせる設計",
-      "url": "https://speakerdeck.com/j5ik2o/archcon2026",
+      "id": "p43aqg",
+      "title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "8ugsvd",
-      "title": "はじめての Lean",
-      "url": "https://unaoya.github.io/lean-intro/",
+      "id": "yyisdr",
+      "title": "iPhoneやアンドロイドは脆弱…！「最強のOS」の名前",
+      "url": "https://gendai.media/articles/-/173207",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "ch54lq",
-      "title": "GMO、サーバー貸出事業で不正アクセス　顧客情報51万件漏洩 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC27B210X21C26A1000000/",
+      "id": "ke42t5",
+      "title": "「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた",
+      "url": "https://anond.hatelabo.jp/20261129001818",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "j5yllp",
-      "title": "【資料公開】コードを書くAI、アーキテクチャーを決める組織",
-      "url": "https://www.ryuzee.com/contents/blog/14629",
+      "id": "xlu39d",
+      "title": "なぜ、Rustは未来永劫普及しないと言えるのか？",
+      "url": "https://zenn.dev/pdfractal/articles/b554fa07e969cc",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
     },
     {
-      "id": "vlvs4b",
-      "title": "AIでしか生み出せない価値とは何か ― 4つの壁と8つの価値創造 - ニューロサイエンスとマーケティングの間 - Between Neuroscience and Marketing",
-      "url": "https://kaz-ataka.hatenablog.com/entry/2026/11/28/085335",
+      "id": "7o19x5",
+      "title": "なぜ、RustがAI時代に覇権言語になる可能性が割と高いのか？",
+      "url": "https://zenn.dev/pdfractal/articles/b8f699c229d42a",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-11-28T03:48:02.036Z",
-      "scrapedAt": "2026-11-28T03:48:02.036Z"
+      "publishedAt": "2026-11-29T02:55:54.025Z",
+      "scrapedAt": "2026-11-29T02:55:54.025Z"
+    },
+    {
+      "id": "r50xvk",
+      "title": "エレコム、よくやった！ ひと目で「仕様」がわかるUSB-Cケーブル",
+      "url": "https://www.gizmodo.jp/article/2611-elecom-usb-c-cable-spec/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sun, 29 Nov 2026 02:35:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "suy4w8",
+      "title": "こんなモデルが欲しかった。G-SHOCKの新作は縦長の上品フェイス",
+      "url": "https://www.gizmodo.jp/article/amazon-g-shock-gma-s160-2611/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sun, 29 Nov 2026 00:15:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "g9v4m5",
+      "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
+      "url": "https://gigazine.net/news/20261129-japanese-height-history/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Sun, 29 Nov 2026 09:00:00 +0900",
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
+    },
+    {
+      "id": "hkufrc",
+      "title": "入れ歯も3Dプリンターで刷る時代？2年試したら88％は無事だった",
+      "url": "https://www.gizmodo.jp/article/2611-3d-printer-dentures-2-year-study/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 23:30:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "z4ztpu",
+      "title": "化学者が消えるタトゥーを考案",
+      "url": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Sun, 29 Nov 2026 08:00:00 +0900",
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
+    },
+    {
+      "id": "wj0yv2",
+      "title": "カセットテープ好き必見。回るリールを再現した機械式腕時計",
+      "url": "https://www.gizmodo.jp/article/2611-tacs-automatic-cassette-watch/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 23:00:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "xhs0mg",
+      "title": "Codexの余計な通信データが削減に。受信量は80％減、会話スレッドは7.48MB→930KB",
+      "url": "https://www.gizmodo.jp/article/2611-codex-reduces-network-traffic/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 22:00:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "ln2kgk",
+      "title": "頭に乗せるの、もう卒業。磁力でどこでも“メガネ置き場”が作れる999円グッズ",
+      "url": "https://www.gizmodo.jp/article/2611-yibooom-magnetic-glasses-holder/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "uuqjb4",
+      "title": "ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです",
+      "url": "https://www.gizmodo.jp/article/2611-apple-watch-ultra-titanium-milanese-loop/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 13:30:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "vt8zqs",
+      "title": "充電ストレスを軽減。ケーブルを「マグネット化」する手があった",
+      "url": "https://www.gizmodo.jp/article/306452-2611-amazon-cio-magnethenkanadaptor/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 13:15:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "acm70m",
+      "title": "【動画追加】「Nape Pro」はDJもできます。DJ機材専門店・OTAIRECORDに売り込んできた【設定ファイル公開】",
+      "url": "https://www.gizmodo.jp/article/nape-pro-se-dj/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 13:00:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "yrpb3i",
+      "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
+      "url": "https://gigazine.net/news/20261128-clickbait-paradox/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 21:30:00 +0900",
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
+    },
+    {
+      "id": "f77hlw",
+      "title": "トランプ氏の投稿を「数ミリ秒はやく読む権利」が売れているらしい。月額最大1600万円",
+      "url": "https://www.gizmodo.jp/article/2611-trumps-social-media-early-access-api/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 12:00:00 GMT",
+      "scrapedAt": "2026-11-29T02:55:54.361Z"
+    },
+    {
+      "id": "5qw4p3",
+      "title": "『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw",
+      "url": "https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 20:46:00 +0900",
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
+    },
+    {
+      "id": "54psa6",
+      "title": "組み立て済みPCをパーツごとに価格表示しおトクかどうか自動判定してくれるサイト「PC Deal Check」",
+      "url": "https://gigazine.net/news/20261128-pc-deal-check/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 19:00:00 +0900",
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
+    },
+    {
+      "id": "7ivbst",
+      "title": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー",
+      "url": "https://gigazine.net/news/20261128-google-fitbit-edge-review/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 18:35:00 +0900",
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
+    },
+    {
+      "id": "kpzkwg",
+      "title": "無料で使えるブラウザベースのファイルマネージャー「FileBrowser Quantum」、超高速検索・複数ユーザー管理・アクセス制御・期限やパスワード付き共有・ファイルプレビュー・編集などができてローカルでセルフホスト可能",
+      "url": "https://gigazine.net/news/20261128-filebrowser-quantum/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Sat, 28 Nov 2026 18:00:00 +0900",
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
     },
     {
       "id": "spog5m",
@@ -109,279 +279,9 @@
       "category": "IT",
       "summary": "",
       "publishedAt": "Sat, 28 Nov 2026 12:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "cy7oib",
-      "title": "【あと3日】「Nape Pro SE」にまつわるコンテンツ、まとめました。",
-      "url": "https://www.gizmodo.jp/article/2611-nape-pro-se-three-days-left/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 03:00:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "2j68am",
-      "title": "世界初のナトリウムイオン搭載モバイルバッテリー。冷凍庫で凍らせてみました",
-      "url": "https://www.gizmodo.jp/article/2611-sodium-ion-mobile-battery/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 02:35:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "w7i88o",
-      "title": "MSIのモニタが27インチ4K＆USB-C（98W）で2万4800円。これはコスパの暴力",
-      "url": "https://www.gizmodo.jp/article/2611-msi-27-inch-4k-monitor-deal/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 02:00:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "m699qg",
-      "title": "「知り合いの顔」でだますビデオ詐欺で約640億円の被害。FBIが押収した録画は900本超",
-      "url": "https://www.gizmodo.jp/article/2611-video-conference-scam-deepfake-fbi/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 02:00:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "6b2b6r",
-      "title": "AppleのiPhoneは中国最大のネット通販セールイベントで最も売れたスマホ10機種のうち6機種を占める",
-      "url": "https://gigazine.net/news/20261128-china-double-11-iphone-domination/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 10:35:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "61ixwn",
-      "title": "人類は350年前にどうやって「光にも速さがある」と気づいたのか？",
-      "url": "https://gigazine.net/news/20261128-light-speed-discovered-350-years-ago/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 10:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "7ubl3d",
-      "title": "そばチェーン「ゆで太郎」は、なぜ個人情報を「持たない」と決めた？　8年続いたバースデークラブ終了の理由を社長に聞いた",
-      "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 10:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:02.173Z"
-    },
-    {
-      "id": "8mpzad",
-      "title": "『スター・ウォーズ：ギャラクティック・レーサー』レビュー、レーシング好きにこそ遊んでほしい名作でした",
-      "url": "https://www.gizmodo.jp/article/2611-star-wars-galactic-racer-review/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 00:15:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "6n0ic8",
-      "title": "AI音声による虚偽通報が深刻化",
-      "url": "https://gigazine.net/news/20261128-fake-911-call-ai/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Sat, 28 Nov 2026 08:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "lldltz",
-      "title": "FDAのGOサイン出ました。イーロン・マスクの脳チップ、いよいよ本番の治験へ",
-      "url": "https://www.gizmodo.jp/article/2611-neuralink-pivotal-study-fda-approval/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 23:00:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "bthq3u",
-      "title": "Amazonセールの疑問。先行セールと本セール、どっちで買うべきか？ 調べてみた",
-      "url": "https://www.gizmodo.jp/article/2611-amazon-sale-senkosale/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 22:30:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "65mi5d",
-      "title": "爆弾の作り方には答えるな。日本でもAIを取り締まる法案を検討中",
-      "url": "https://www.gizmodo.jp/article/2611-japan-ai-regulation-penalties/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 22:00:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "c7rxmy",
-      "title": "【魔改造】iPhone Duoは高すぎる。ならSurface DuoにiOS入れちゃおう！",
-      "url": "https://www.gizmodo.jp/article/2611-surface-duo-ios-install/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 22:00:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "lkzzqu",
-      "title": "シンプルな構文で美しい図を自動生成する「D2」が進化、非営利化で独自レイアウトエンジンもオープンソース化",
-      "url": "https://gigazine.net/news/20261127-d2/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 23:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "mhrplm",
-      "title": "電気自動車、タイヤの減り早すぎ。交換ペースがガソリン車の倍以上",
-      "url": "https://www.gizmodo.jp/article/ev-car-wheels-2/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 14:00:00 GMT",
-      "scrapedAt": "2026-11-28T03:48:02.137Z"
-    },
-    {
-      "id": "notm6t",
-      "title": "ゴミ捨て場で大量のアポピスの儀式の痕跡が見つかり古代エジプトでは呪いの儀式が広く行われていたことが明らかに",
-      "url": "https://gigazine.net/news/20261127-curse-ritual-widespread-ancient-egypt/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 22:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "5w7y5u",
-      "title": "GoogleがAIエージェントによるGmailなどへのAPI直接アクセスを制限へ、MCPサーバーかCLIの使用を要求",
-      "url": "https://gigazine.net/news/20261127-google-workspace-ai-tools-mcp/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 21:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "jn98zi",
-      "title": "YouTubeで広告が出たら自動的にページを再読み込みして広告を消すChrome拡張「YouTube Ad Punisher」",
-      "url": "https://gigazine.net/news/20261127-youtube-ad-punisher/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 20:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "e9znby",
-      "title": "有酸素運動と筋力トレーニングの順番が血糖値調節に影響するとの研究結果",
-      "url": "https://gigazine.net/news/20261127-workout-blood-sugar/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 19:00:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "ru4lfk",
-      "title": "2026年11月27日のヘッドラインニュース",
-      "url": "https://gigazine.net/news/20261127-headline/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 18:21:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:01.769Z"
-    },
-    {
-      "id": "hxzo05",
-      "title": "顧客情報を守るため、売上15％の自社ECを閉店　ドールメーカーが明かした「決断」の背景",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003518/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 16:47:38 +0900",
-      "scrapedAt": "2026-11-28T03:48:02.173Z"
-    },
-    {
-      "id": "s8vi36",
-      "title": "「AI関連の需要強い」京セラ　5年で設備投資9000億円、データセンター需要狙う",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003521/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 16:19:56 +0900",
-      "scrapedAt": "2026-11-28T03:48:02.173Z"
-    },
-    {
-      "id": "3xde8s",
-      "title": "「時給1280円?」「在宅勤務」　ローソンが募集する「アバターオペレーター」という謎のお仕事",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003511/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 15:42:43 +0900",
-      "scrapedAt": "2026-11-28T03:48:02.173Z"
-    },
-    {
-      "id": "irk0xg",
-      "title": "止まらないKARTE漏えい　契約終了後「削除されたはず」のデータ流出相次ぐ　「人的オペレーションと管理の不備」",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003517/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 14:55:00 +0900",
-      "scrapedAt": "2026-11-28T03:48:02.173Z"
-    },
-    {
-      "id": "6g3rvg",
-      "title": "聴覚障害の社員にスマートグラス支給　会話をリアルタイムに文字表示　ソフトバンク、連携アプリも独自開発",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003516/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 13:41:50 +0900",
-      "scrapedAt": "2026-11-28T03:48:02.173Z"
-    },
-    {
-      "id": "nf3ry1",
-      "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
-      "url": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 04:40:24 GMT",
-      "scrapedAt": "2026-11-28T03:48:01.853Z"
-    },
-    {
-      "id": "d8refr",
-      "title": "MCPに新機能「Skills over MCP」登場　ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003513/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Fri, 27 Nov 2026 13:33:51 +0900",
-      "scrapedAt": "2026-11-28T03:48:02.173Z"
+      "scrapedAt": "2026-11-29T02:55:54.325Z"
     }
   ],
   "dailySummary": "",
-  "generatedAt": "2026-11-28T03:48:06.052Z"
+  "generatedAt": "2026-11-29T02:55:56.832Z"
 }

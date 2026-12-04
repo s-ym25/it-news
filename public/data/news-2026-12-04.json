@@ -2,114 +2,474 @@
   "date": "2026-12-04",
   "items": [
     {
-      "id": "81ny2z",
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+      "id": "clqm2g",
+      "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
+      "url": "https://togetter.com/li/2778513",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "v9dvmo",
-      "title": "放置サイトはMuseにまかせよう - ぼくはまちちゃん！",
-      "url": "https://blog.hamachiya.jp/entry/muse",
+      "id": "1por8m",
+      "title": "お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券",
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "bm9ynf",
-      "title": "Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」",
-      "url": "https://togetter.com/li/2778225",
+      "id": "8ixvb3",
+      "title": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "rbv9q6",
-      "title": "「なんJとかいう死んだ掲示板の文化だけがインターネットを徘徊している",
-      "url": "https://anond.hatelabo.jp/20261203141652",
+      "id": "d52j78",
+      "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "ym7u5g",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
+      "id": "50zcq1",
+      "title": "新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話",
+      "url": "https://togetter.com/li/2778552",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "kthze4",
-      "title": "生産性を100倍にするために足りないのは狂気である - だいくしー(@daiksy)のはてなブログ",
-      "url": "https://daiksy.hatenablog.jp/entry/2026/12/03/151916",
+      "id": "izmzrc",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "powzj3",
-      "title": "プログラマのためのLean 4入門",
-      "url": "https://sakurada.github.io/lean-for-programmers/",
+      "id": "cclcsy",
+      "title": "空気が重かったチームを、愚者のふりをして立て直した話 - Qiita",
+      "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "ktxbqj",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "id": "53qxag",
+      "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5908.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "jvgm2h",
-      "title": "AIが暗号の安全性を揺るがす発見、米政府が認める　耐量子暗号への移行急ぐ　テック8社も支持",
-      "url": "https://japan.cnet.com/article/35255768/",
+      "id": "nqsl0k",
+      "title": "AIとか関係なく、楽しく仕事をするために心がけていること - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/enjoying-work-beyond-ai",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "kni1cw",
-      "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル",
-      "url": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
+      "id": "3wde94",
+      "title": "健康診断予約システムに不正アクセス 保険証番号など漏えい | NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86424",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
       "summary": "",
-      "publishedAt": "2026-12-03T21:25:26.615Z",
-      "scrapedAt": "2026-12-03T21:25:26.615Z"
+      "publishedAt": "2026-12-04T10:58:43.197Z",
+      "scrapedAt": "2026-12-04T10:58:43.197Z"
     },
     {
-      "id": "7tzd7b",
-      "title": "これを選べばOK。Apple Watchのコスパ最強モデルが15%オフ",
-      "url": "https://www.gizmodo.jp/article/2611-apple-watch-se-3-discount/",
+      "id": "wpunzu",
+      "title": "仕事で使える左手デバイス。セールで5000円切ってる「Ulanzi D100H Dial」買ってみた",
+      "url": "https://www.gizmodo.jp/article/ulanzi-d100h-dial-review/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
       "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 21:15:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
+      "publishedAt": "Fri, 04 Dec 2026 10:45:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "jodohz",
+      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+      "url": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 19:30:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "eg53gh",
+      "title": "オールドコンデジよりも合理的な選択肢。KODAK「PIXPRO C1」がめちゃくちゃ売れてる理由が分かった",
+      "url": "https://www.gizmodo.jp/article/2612-kodak-pixpro-c1-review/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 10:30:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "kg7hmu",
+      "title": "毎年悩まされていたあかぎれ。1枚8.6円のニトリル手袋で卒業できた",
+      "url": "https://www.gizmodo.jp/article/2612-amazon-nitrile-gloves-review/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 10:15:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "1bxpm3",
+      "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
+      "url": "https://gigazine.net/news/20261204-open-weight-model-score/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 19:00:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "j1hg8q",
+      "title": "身軽でいたいガジェット好きへ。「bitplay」のアイテムが実に理想的でした",
+      "url": "https://www.gizmodo.jp/article/2612-bitplay-review/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 10:00:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "9pf0zv",
+      "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 18:48:16 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "n0187i",
+      "title": "2026年12月4日のヘッドラインニュース",
+      "url": "https://gigazine.net/news/20261204-headline/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 18:47:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "lp2w8c",
+      "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 18:41:36 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "xc09av",
+      "title": "絶対今がイチバン安い。Creative Cloud Pro、58％OFF（6万円引き）は常軌を逸している…",
+      "url": "https://www.gizmodo.jp/article/2612-creative-cloud-pro-sale-58-off/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 09:30:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "pd2q05",
+      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 18:19:48 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "qafa50",
+      "title": "12倍ズームで庭の端まで寄れる。Anker新作の防犯カメラが6千円オフ",
+      "url": "https://www.gizmodo.jp/article/2612-anker-eufy-solocame50-amazon-blackfriday/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 09:15:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "hp32ei",
+      "title": "ここまでラクだとは…。3,680円のエレコムのバッテリー空気入れでタイヤ交換が苦じゃなくなった",
+      "url": "https://www.gizmodo.jp/article/2612-elecom-battery-air-pump/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 09:00:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "m1jc8b",
+      "title": "『VIVANT』とコラボしたCoCo壱番屋の「トムヤムクンスープカレー」レトルト版はタイ料理らしさ満点で癖になる味わい",
+      "url": "https://gigazine.net/news/20261204-coco-ichibanya-vivant-tomyamkung/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 17:30:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "s9pge",
+      "title": "在庫確保急いで！ UGREENのQi2対応ワイヤレス充電ステーション、驚愕の1,000円台",
+      "url": "https://www.gizmodo.jp/article/2612-ugreen-qi2-wireless-charger-sale/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 08:30:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "88axta",
+      "title": "荷物多め女子、AQUOS sense11と財布だけで街に放たれる",
+      "url": "https://www.gizmodo.jp/article/aquos-sense11-walk/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "rn2fhm",
+      "title": "音質・安定性・持続力のメリット大。1,000円台からお迎えできる有線イヤホン3選＋1",
+      "url": "https://www.gizmodo.jp/article/2612-best-budget-wired-earphones-amazon/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 07:00:00 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.695Z"
+    },
+    {
+      "id": "j5th3a",
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 15:59:52 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "vpbxmi",
+      "title": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める",
+      "url": "https://gigazine.net/news/20261204-google-parents-lawsuit/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 15:55:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "gmwjfk",
+      "title": "Appleが2026年のApp Store Awardsの受賞作を発表、iPhoneベストゲームは「BALL x PIT」でiPadベストゲームは「アークナイツ：エンドフィールド」",
+      "url": "https://gigazine.net/news/20261204-apple-2026-app-store-awards/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 15:33:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "af02zt",
+      "title": "AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場",
+      "url": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 15:30:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "h68okl",
+      "title": "EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表",
+      "url": "https://gigazine.net/news/20261204-openeurollm-prelude-9b/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 14:53:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "sfevod",
+      "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 14:51:49 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "s0sziv",
+      "title": "NVIDIA製半導体の中国への不正輸出に関する調査をラトニック商務長官らが妨害していたと商務省捜査官が内部告発",
+      "url": "https://gigazine.net/news/20261204-lutnick-interfered-nvidia-case/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 14:50:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "ps66bp",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 14:08:28 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "uahbct",
+      "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 14:03:01 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "cp1lmq",
+      "title": "ITシステムの「暗号破り」、AIで早まる恐れ　米政府とIT大手が勧告　仮想通貨は暴落",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 12:15:30 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "rdr1pi",
+      "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止　「VIVANT」公開の週末に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 11:59:47 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "zc375y",
+      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 11:38:47 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.869Z"
+    },
+    {
+      "id": "le5hzc",
+      "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
+      "url": "https://zenn.dev/fusic/articles/36d293c5202806",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 00:06:50 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
+    },
+    {
+      "id": "t2hpja",
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 00:00:13 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
+    },
+    {
+      "id": "xy5b7w",
+      "title": "自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK",
+      "url": "https://gigazine.net/news/20261204-switchbot-s30/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "",
+      "publishedAt": "Fri, 04 Dec 2026 09:00:00 +0900",
+      "scrapedAt": "2026-12-04T10:58:43.058Z"
+    },
+    {
+      "id": "sd3cex",
+      "title": "薬局でもらう説明書から見る、薬剤のモデリング",
+      "url": "https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "",
+      "publishedAt": "Thu, 03 Dec 2026 23:30:05 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
+    },
+    {
+      "id": "71abfv",
+      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
+      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "",
+      "publishedAt": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
+    },
+    {
+      "id": "7jrwgp",
+      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
+      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "",
+      "publishedAt": "Thu, 03 Dec 2026 22:00:07 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
+    },
+    {
+      "id": "54p2km",
+      "title": "DGX Spark(x2) 購入記",
+      "url": "https://zenn.dev/nsi/articles/bdc1e81d101e3d",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "",
+      "publishedAt": "Thu, 03 Dec 2026 22:00:06 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
+    },
+    {
+      "id": "cx1snq",
+      "title": "マンションの屋上にStarlinkを置かせてもらった話",
+      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "",
+      "publishedAt": "Thu, 03 Dec 2026 20:00:57 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
     },
     {
       "id": "7vbyzs",
@@ -119,7 +479,7 @@
       "category": "プログラミング",
       "summary": "",
       "publishedAt": "2026-12-03T15:34:06.000Z",
-      "scrapedAt": "2026-12-03T21:25:26.459Z"
+      "scrapedAt": "2026-12-04T10:58:43.069Z"
     },
     {
       "id": "oumobd",
@@ -129,359 +489,39 @@
       "category": "プログラミング",
       "summary": "",
       "publishedAt": "2026-12-03T15:29:28.000Z",
-      "scrapedAt": "2026-12-03T21:25:26.459Z"
+      "scrapedAt": "2026-12-04T10:58:43.069Z"
     },
     {
-      "id": "gni1rf",
-      "title": "Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」",
-      "url": "https://gigazine.net/news/20261203-atlasos/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 23:00:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "9vt7ya",
-      "title": "スーファミ、“透明な箱だけ”になる。カセット挿すだけのミニマル互換機",
-      "url": "https://www.gizmodo.jp/article/2612-epilogue-sn-operator-snes-cartridge-reader/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "qsxox8",
-      "title": "太陽65億個分の超巨大ブラックホール、120億年の時を経て人類に発見される",
-      "url": "https://www.gizmodo.jp/article/supermassive_black-hole_6-5-billion_solar_masses/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 13:30:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "x5jwu8",
-      "title": "カット野菜を買うの、もうやめる。とんかつ屋の千切りキャベツを再現するピーラー",
-      "url": "https://www.gizmodo.jp/article/2612-amazon-nonojicabbagepmax-qjj/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 13:15:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "kqledd",
-      "title": "デスク裏を守護る100W×3の怪物。3連巻取り式ケーブル、その名は「ケルベロス」",
-      "url": "https://www.gizmodo.jp/article/2612-cio-retractable-usb-c-cable-cerberus/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 13:00:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "ib6lz1",
-      "title": "はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される",
-      "url": "https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 21:50:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "w16q5b",
-      "title": "AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開",
-      "url": "https://gigazine.net/news/20261203-how-to-reduce-token-usage/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 21:40:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "o8x72a",
-      "title": "ちょっとナメていた骨伝導。「Shokz OpenRun Air 2」で降参しました",
-      "url": "https://www.gizmodo.jp/article/shokz_openrun-air-2_review/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 12:30:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "3tpww5",
-      "title": "まだほとんど知られていない海王星内部の異常な気候や性質とは？",
-      "url": "https://gigazine.net/news/20261203-wrong-neptune/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 21:15:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "br1jsx",
-      "title": "無料の二要素認証アプリ「Ente Auth」でSteamの認証コードを生成したり認証コードを一時的に共有したりしてみた",
-      "url": "https://gigazine.net/news/20261203-ente-auth-ios-steam/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 21:00:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "q7d6z5",
-      "title": "1時間に約60個の流れ星。12月14日深夜、今年のふたご座流星群はスゴイんです",
-      "url": "https://www.gizmodo.jp/article/2612-gemini-meteorshower-2023-december/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "1po87w",
-      "title": "今年のSpotify「振り返り機能」、好みがそっくりのユーザーを見つけてくれたりする",
-      "url": "https://www.gizmodo.jp/article/2612-spotify-wrapped-audio-twin/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 11:10:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "q0evm7",
-      "title": "読んでから、自分がちょっと変わった。ギズモード編集部員が影響を受けた5冊",
-      "url": "https://www.gizmodo.jp/article/2612-gizmodo-editors-favorite-books/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 11:00:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "g7t99t",
-      "title": "編集部が影響を受けたマンガ9選",
-      "url": "https://www.gizmodo.jp/article/2612-editorial-recommended-manga-9/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 10:30:00 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.757Z"
-    },
-    {
-      "id": "2z2dpx",
-      "title": "NSAによる耐量子暗号への移行勧告は一体何を意味するのか？",
-      "url": "https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 19:17:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "emhra1",
-      "title": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 19:00:06 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "rug0bc",
-      "title": "ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル",
-      "url": "https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 19:00:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "rupvf1",
-      "title": "2026年12月3日のヘッドラインニュース",
-      "url": "https://gigazine.net/news/20261203-headline/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 18:06:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "oh57wb",
-      "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
-      "url": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 17:40:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
-    },
-    {
-      "id": "crrd51",
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 17:34:37 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "s5fzcu",
-      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+      "id": "mbo819",
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
       "source": "Zenn",
       "category": "プログラミング",
       "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.512Z"
+      "publishedAt": "Thu, 03 Dec 2026 15:00:40 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
     },
     {
-      "id": "w23b1w",
-      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+      "id": "yt8oat",
+      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
+      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
       "source": "Zenn",
       "category": "プログラミング",
       "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.512Z"
+      "publishedAt": "Thu, 03 Dec 2026 15:00:38 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
     },
     {
-      "id": "qfdm7f",
-      "title": "LLM RL 学習が崩壊する場合にまず調査すべきこと",
-      "url": "https://zenn.dev/noetra_techblog/articles/3a812979343f05",
+      "id": "teko1j",
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
       "source": "Zenn",
       "category": "プログラミング",
       "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:33 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.512Z"
-    },
-    {
-      "id": "mbgkv9",
-      "title": "Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition",
-      "url": "https://zenn.dev/rktm/articles/bc8bcc604d431c",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 07:57:26 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.512Z"
-    },
-    {
-      "id": "uuai1q",
-      "title": "韓国で広がる「AI眼鏡」不正受験　レンタル業者の正体は高校生　1カ月で26万円の収入　ソウルからヨボセヨ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 13:20:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "xzaeqh",
-      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 13:06:27 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "tfdrvr",
-      "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点　その狙いは",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 12:35:56 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "xxldrb",
-      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 12:00:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "q64sj5",
-      "title": "不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 11:46:17 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "z02p2g",
-      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
-      "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 02:23:44 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.512Z"
-    },
-    {
-      "id": "a1exxy",
-      "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 10:59:29 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "alr91q",
-      "title": "「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 10:34:37 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "z36nfc",
-      "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告　AIによる暗号研究の進展受け",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 09:51:45 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.828Z"
-    },
-    {
-      "id": "7lmbyz",
-      "title": "AI時代の開発が陥る「自己消費ループ」をどう防ぐか？──速く作れる時代だからこそ「終わらせることを始める」",
-      "url": "https://zenn.dev/wn_engineering/articles/2165b3f83a9288",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 00:00:06 GMT",
-      "scrapedAt": "2026-12-03T21:25:26.512Z"
-    },
-    {
-      "id": "si72l7",
-      "title": "【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー",
-      "url": "https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "",
-      "publishedAt": "Thu, 03 Dec 2026 09:00:00 +0900",
-      "scrapedAt": "2026-12-03T21:25:26.371Z"
+      "publishedAt": "Thu, 03 Dec 2026 15:00:37 GMT",
+      "scrapedAt": "2026-12-04T10:58:43.208Z"
     }
   ],
   "dailySummary": "",
-  "generatedAt": "2026-12-03T21:25:31.612Z"
+  "generatedAt": "2026-12-04T10:58:50.000Z"
 }

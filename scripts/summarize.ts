@@ -62,8 +62,9 @@ export async function summarizeNews(items: NewsItem[]): Promise<NewsItem[]> {
     try {
       // Claude APIを呼び出して要約を生成
       const response = await client.messages.create({
-        model: "claude-sonnet-4-5-20250929", // 使用するAIモデル
-        max_tokens: 4096, // 最大出力トークン数（AIの返答の長さ上限）
+        model: "claude-sonnet-5-5", // 使用するAIモデル
+        max_tokens: 8192, // 最大出力トークン数（thinkingの消費分も含むので余裕を持たせる）
+        output_config: { effort: "low" }, // 要約用途なので思考は浅く（コストと待ち時間を抑える）
         messages: [
           {
             role: "user", // ユーザーからのメッセージとして送る
@@ -85,9 +86,7 @@ ${articleList}
       });
 
       // AIの返答からテキスト部分を取得
-      // response.content は配列で、最初の要素のtype が "text" ならテキストが入っている
-      const text =
-        response.content[0].type === "text" ? response.content[0].text : "";
+      const text = extractText(response.content);
 
       // 返答テキストをパース（解析）して要約の配列に変換
       const summaries = parseSummaries(text, batch.length);
@@ -113,6 +112,24 @@ ${articleList}
   }
 
   return summarized;
+}
+
+/**
+ * extractText — Claudeの返答から本文テキストだけを取り出す
+ *
+ * 返答の content は複数ブロックの配列で、思考（thinking）ブロックが
+ * 本文より前に入ることがある。思考ブロックは既定では中身が空なので、
+ * 先頭ブロックを本文と決めつけると要約が空のまま進んでしまう。
+ * 位置ではなく type で本文ブロックを探すこと。
+ *
+ * @param content - 返答の content 配列
+ * @returns 本文テキスト（本文ブロックが無ければ空文字）
+ */
+function extractText(content: Anthropic.ContentBlock[]): string {
+  const textBlock = content.find(
+    (block): block is Anthropic.TextBlock => block.type === "text"
+  );
+  return textBlock ? textBlock.text : "";
 }
 
 /**
@@ -184,8 +201,9 @@ export async function generateDailySummary(
   try {
     console.log("Generating daily summary...");
     const response = await client.messages.create({
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 1024,
+      model: "claude-sonnet-5-5",
+      max_tokens: 4096, // thinkingの消費分も含むので余裕を持たせる
+      output_config: { effort: "low" },
       messages: [
         {
           role: "user",
@@ -203,9 +221,7 @@ ${articleList}
       ],
     });
 
-    const text =
-      response.content[0].type === "text" ? response.content[0].text : "";
-    return text.trim();
+    return extractText(response.content).trim();
   } catch (error) {
     console.error("Daily summary generation failed:", error);
     return "";

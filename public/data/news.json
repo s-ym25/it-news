@@ -1,295 +1,445 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "id": "hicczs",
-      "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
-      "url": "https://type.jp/et/feature/32323/",
+      "id": "u085sm",
+      "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
+      "url": "https://ascii.jp/elem/000/004/455/4455142/",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "まつもとゆきひろ氏が、自らコードを書かず、レビューもAIに任せる開発スタイルを取り入れた理由を語るインタビュー記事と思われます。人間が開発ループから外れることで、判断や設計の役割がどう変わるのかが論点になりそうです。AI時代のエンジニアの役割や、品質保証の考え方を見直すきっかけになる内容です。なお、タイトルのみからの推測であり、詳細は記事本文の確認が必要です。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "Googleが、AIにパソコン操作を任せられる機能を無料で開放し、日本も対象に含まれるとの報道です。ブラウザやアプリの操作を自動化するエージェント型機能とみられ、定型作業の効率化が期待されます。一方、誤操作や権限管理、情報漏えいといったリスクへの配慮も求められます。なお、これはタイトルからの推測を含みます。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "1xiclp",
-      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+      "id": "de5r4c",
+      "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "プログラミング未経験の税理士がAIで業務ツールを自作したものの、保守作業に月100時間もかかる事態になったという事例のようです。AIで手軽に作れても、運用・修正・障害対応といった保守の負担は残り、むしろ膨らむ可能性があることを示唆しています。非エンジニアによる内製化の利点とリスクを考えさせる話題です。詳細は本文で確認が必要です。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "NTTドコモビジネスのエンジニアブログによる、ファシリテーションの振り返り記事です。「自分が進めなければ」という意識を手放したところ、会議で次のアクションが決まりやすくなったという経験談とみられます。参加者の主体性を引き出す進行の工夫は、チーム運営に役立つ可能性があります。詳細は本文未確認で、タイトルからの推測です。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "p3e1pq",
-      "title": "確信した。「日本人はAIに対する考え方を間違えている」 - Qiita",
-      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+      "id": "wmack6",
+      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "「日本人はAIに対する考え方を間違えている」という主張を述べたQiitaの投稿です。AIの活用や期待の持ち方、リスクへの向き合い方に関する日本の傾向を批判的に論じている可能性があります。個人の意見記事であり、議論を呼びやすいテーマです。具体的な論点は本文での確認が必要です。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "GitHubが、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。変更内容を視覚的に共有できるため、UI変更や性能比較のレビューがしやすくなると考えられます。レビューの理解速度向上やコミュニケーションコストの低減が期待されます。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "34plql",
-      "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/16/6029.html",
+      "id": "q1wfqz",
+      "title": "子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒",
+      "url": "https://togetter.com/li/2784857",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "生成AIの最新技術を週次で紹介する連載で、家庭用PCで動く無料の音楽生成AI「ACE Music v1 Flash」や、学びたい内容をルール攻略型のブラウザゲームに変換する「Game-Anything」など5つが解説されているようです。ローカル実行可能なモデルの性能向上や、教育分野への応用が進んでいることがうかがえます。生成AIの活用領域が広がる動向を把握するのに役立ちます。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "水銀に憧れた投稿者が、中学生の頃に温度計や傾斜スイッチを割って集め、現在は約1900グラムを自宅に保管しているという体験談のまとめです。保管や処分に手間がかかることも語られているようです。水銀は毒性があり、蒸気の吸入や漏えいの危険があるため、扱いや廃棄には自治体や専門業者のルールに従う必要があります。真似は危険です。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "q3maip",
-      "title": "今すぐLeanを使ってください - Qiita",
-      "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
+      "id": "kj12kd",
+      "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
+      "url": "https://blog.flatt.tech/entry/redis_cicd_attacked",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "形式検証や定理証明のツール「Lean」を今すぐ使うべきだと勧めるQiita記事のようです。AIによるコード生成が広がる中、正しさを数学的に保証する手段への関心が高まっていることが背景にあると考えられます。AIと形式手法の組み合わせの重要性を訴える内容と推測されます。詳細は本文の確認が必要です。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "Redis関連のGitHubリポジトリ群がサプライチェーン攻撃を受けた件について、GMO Flatt Securityが概要と対応指針を解説した記事です。CI/CDが攻撃経路になった点が題名から示唆され、依存関係やワークフロー権限の見直しが重要になります。利用者は影響範囲の確認、シークレットの再発行、ビルド成果物の検証などの対応が必要になる可能性があります。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "vzit41",
-      "title": "2026年12月現在の Muse の活用状況 - Qiita",
-      "url": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
+      "id": "284cti",
+      "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "2026年12月時点での「Muse」の活用状況をまとめたQiita記事です。Museは後続の記事から、PC操作まで任せられるAIツールとみられます。実際の利用例や得られた知見、課題などが整理されている可能性があります。個人の利用報告として参考になりそうです。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "判定に特化したAI「Gemini Decision 2」が登場し、出力トークンが無料になると報じられています。分類や合否判断など、短い答えを返す用途でコストを抑えられる点が特徴とみられます。大量の判定処理を行う企業や開発者にとって運用費の削減につながる可能性がありますが、詳しい仕様や条件は記事で確認が必要です。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "bdz9vh",
-      "title": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2165136.html",
+      "id": "jifcgd",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "「Muse」がWindows版として登場し、PCの操作までAIに任せられるようになったと報じるニュースです。AIエージェントがデスクトップ上のアプリやファイルを操作できることで、業務の自動化が一段と進む可能性があります。一方で、権限管理やセキュリティ、誤操作のリスクにも注意が必要になりそうです。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "Cloudflareが、Workers向けの「OIDC bindings」を紹介しています。Worker自身がOIDCトークンを見ない設計にすることで、トークン漏えいのリスクを減らす狙いがあるとみられます。外部クラウドサービスへの認証を、長期的な秘密情報を持たずに安全に行える仕組みとして、セキュリティ強化に役立つと考えられます。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "b2xwoo",
-      "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多　AIが下請け構造変える - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
+      "id": "jxxncd",
+      "title": "[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "日本経済新聞の記事で、IT業界では大手が堅調な一方、倒産件数が過去最多になるなど淘汰が進んでいると報じています。AIの普及が下請け構造を変えつつあることが背景にあるとみられます。人月型の受託開発や多重下請けに依存する中小企業が特に厳しい状況に置かれる可能性があります。業界の再編や、求められるスキルの変化が進みそうです。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "ライターが自分用のテキストエディタを作りたくなる理由を考察するコラムです。執筆環境へのこだわりや使い勝手の追求が動機と考えられますが、開発は保守や機能面で大変な「茨の道」だとも述べられています。文章を書く人の道具への思い入れを描いた読み物とみられます。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "ecz7zo",
-      "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！ - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+      "id": "7qfqss",
+      "title": "「住所もバレた、本当に怖い」　楽天証券が見逃したデータ管理の穴 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "食べログの技術ブログによるアドベントカレンダー記事で、「阿頼耶識MCP」を使ってAIに擬似的な長期記憶を与える試みを紹介しているようです。MCP(Model Context Protocol)を通じて、AIが過去の情報を参照・保持できる仕組みを扱っていると推測されます。AIエージェントの文脈保持という課題への実践的なアプローチとして興味深い内容です。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "楽天証券で不正アクセスなどによるデータ流出が起き、利用者の住所まで知られたことへの不安の声を伝える日本経済新聞の記事です。同社のデータ管理に見逃された穴があったことが示唆されます。個人情報の保護体制や認証の強化、再発防止策が問われ、利用者には警戒や不審な連絡への注意が求められます。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "ifxslr",
-      "title": "縁切り神社として知られる安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間の残業が常態化、労働時間が長くなるとは…→AI並みのプロンプトが大事かも",
-      "url": "https://togetter.com/li/2784581",
+      "id": "1bjb4p",
+      "title": "GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え　表示再開のめど示さず",
+      "url": "https://japan.cnet.com/article/35256480/",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "縁切り神社の安井金比羅宮で「病気が再発せず長く働けますように」と願ったところ、月80時間の残業が常態化したという体験談をまとめたTogetterまとめです。願い方の言葉が意図しない形で叶ったという笑い話で、AIへのプロンプトの書き方の重要性になぞらえています。指示の曖昧さが予想外の結果を招くという点で、プロンプト設計の教訓として語られています。",
-      "publishedAt": "2026-12-16T09:44:41.413Z",
-      "scrapedAt": "2026-12-16T09:44:41.413Z"
+      "summary": "GMOの「お名前.com レンタルサーバー」で、ウェブサイトの停止が3日を超え、表示再開のめどが示されていないと報じられています。利用者の事業やサイト運営に大きな影響が出ていると考えられます。原因の説明や復旧見通し、補償対応が焦点となり、バックアップや複数環境での運用といった備えの重要性も改めて意識されそうです。",
+      "publishedAt": "2026-12-17T02:08:59.235Z",
+      "scrapedAt": "2026-12-17T02:08:59.235Z"
     },
     {
-      "id": "qxyywp",
-      "title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
-      "url": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "OpenAIが、AI規制を担う新しい連邦機関の設立を議会や政府に提案したと報じられています。AI技術の急速な進展を受け、統一的な監督体制を求める動きの一環とみられます。一方で、規制の枠組みづくりに開発企業が関与することには、自社に有利な制度設計になるとの懸念も出そうです。詳細な権限や対象範囲は、記事タイトルからは分かりません。",
-      "publishedAt": "Wed, 16 Dec 2026 18:30:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
-    },
-    {
-      "id": "hqgc4o",
-      "title": "ジョブズの手書きが残るApple初代PC、1億6000万円に届きそう",
-      "url": "https://www.gizmodo.jp/article/apple-1-steve-jobs-50-auction/",
+      "id": "u5v7ea",
+      "title": "サムスン 2027年折りたたみスマホ予測。既存の3機種継続か？ IMEIデータベースで確認される",
+      "url": "https://www.gizmodo.jp/article/samsung-galaxy-z-9-imei-2027/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "スティーブ・ジョブズの手書きが残るApple初代PC(Apple-1)が、約1億6000万円に達しそうなオークションにかけられているようです。Apple-1は現存数が少なく、同社の原点を示す歴史的資料として高い人気があります。ジョブズ本人の関与を示す痕跡があることで、コレクター価値がさらに高まっていると考えられます。",
-      "publishedAt": "Wed, 16 Dec 2026 09:30:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "サムスンの2027年の折りたたみスマホについて、IMEIデータベースに登録された型番から、現行の3機種体制が続く可能性が示唆されています。Galaxy Z Fold、Flip、そしてワイド系などのラインナップが維持されるかが焦点です。IMEI登録は発売の数か月前に行われるのが通例で、新製品の準備状況を測る手がかりになります。ただしタイトルからの推測で、詳細な仕様や発売時期は確定していません。",
+      "publishedAt": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "ijcu20",
-      "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
-      "url": "https://gigazine.net/news/20261216-hotd0g-ios/",
+      "id": "oerjaf",
+      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "url": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
       "source": "Gigazine",
       "category": "IT",
-      "summary": "iOSでアプリが他のアプリのデータを読み書き・改変できるゼロデイ脆弱性「hotd0g」が公開されたと伝えられています。ゼロデイのため、公開時点では修正パッチが提供されていない可能性があります。悪用されれば、アプリ間の隔離というiOSの基本的なセキュリティ設計が崩れ、個人情報の流出や改ざんにつながるおそれがあります。ユーザーはAppleの更新情報に注意し、不審なアプリを入れないことが重要です。",
-      "publishedAt": "Wed, 16 Dec 2026 18:23:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
+      "summary": "4つの州の司法長官が、Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX、Alibaba、DeepSeek、Moonshot AI、Z.aiなど米中の主要AI企業を相手に訴訟を起こしたとされます。主張の核心は、最先端AIを規制するのに新法は不要で、既存の法律で対応できるという点のようです。AI規制をめぐる連邦と州の綱引きが続くなかで、州当局が既存法の執行に動いた例として注目されます。企業側の開発・運用体制にも影響しうる動きです。",
+      "publishedAt": "Thu, 17 Dec 2026 10:33:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
     },
     {
-      "id": "6doft6",
-      "title": "ベルギーで完成寸前のGoogleデータセンターに建設中止命令。原因は…",
-      "url": "https://www.gizmodo.jp/article/belgium_google_datacenter_construction_halt/",
+      "id": "j7z3pv",
+      "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "タイムズカーで発生した情報漏えいをめぐり、個人情報保護委員会が指導を行いました。サポートが終了したフレームワークの脆弱性が約4年放置されていたことが背景にあります。診断では危険度が「中」や「Low」と評価されたため、対応が後回しにされたとのことです。リスク評価の運用や、サポート切れ部品の管理の甘さが問われる事例で、他社にも教訓となります。",
+      "publishedAt": "Thu, 17 Dec 2026 10:32:25 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
+    },
+    {
+      "id": "z6e6e2",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "Metaが動画生成の「Muse Video 2」と画像生成の「Muse Image 2」を公開しました。動画は音声付きで最大30秒まで生成でき、長編動画の制作にも対応するとされています。生成AIによる映像制作の分野で、OpenAIやGoogleなどとの競争が一段と激しくなりそうです。クリエイターや広告制作の現場での活用が期待されます。",
+      "publishedAt": "Thu, 17 Dec 2026 10:20:39 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
+    },
+    {
+      "id": "oa840f",
+      "title": "モトローラのワイド折りたたみスマホ。どうやらiPhone Duoよりも安いみたい",
+      "url": "https://www.gizmodo.jp/article/2612-motorola-razr-flex-price/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "ベルギーで完成間近だったGoogleのデータセンターに、建設中止命令が出たと報じられています。タイトルは原因が別にあることを示唆していますが、具体的な理由は記事タイトルからは分かりません。データセンターは電力・水の消費や環境許認可をめぐり、各地で議論の的になっています。今回の件は、AIブームに伴うインフラ拡大の難しさを示す事例といえそうです。",
-      "publishedAt": "Wed, 16 Dec 2026 09:00:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "モトローラが、横幅の広いタイプの折りたたみスマホ「razr flex」とみられる端末を準備しており、価格がiPhone Duoより安くなりそうだと報じられています。Appleが折りたたみ市場に参入するとの観測があるなか、価格面で対抗する狙いがあるようです。ワイド型折りたたみは新しい競争軸になりつつあります。ただし価格は未確定の情報です。",
+      "publishedAt": "Thu, 17 Dec 2026 01:00:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "o0k00x",
-      "title": "便利だけど落としたら絶対ダメなやつ。カードと小物が入るMagSafeポーチ",
-      "url": "https://www.gizmodo.jp/article/2612-spigen-magsafe-mini-pouch/",
+      "id": "o160ug",
+      "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "Googleは「Gemini Live Duplex 1」を発表しました。話しながら同時に聞き、見て反応できる全二重のAIモデルとされています。従来の交互に話す音声AIと違い、相づちや割り込みなど自然な会話に近づく点が特徴です。カメラ映像などと組み合わせたリアルタイム支援や、音声アシスタントの使い勝手向上につながると見られます。",
+      "publishedAt": "Thu, 17 Dec 2026 09:05:30 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
+    },
+    {
+      "id": "bnqcty",
+      "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+      "url": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "動画の高画質化や背景透過に使えるDigiartyのAIツールが、期間限定で最大77%オフになるセールの紹介記事です。クリスマスキャンペーンとして、毎日回せるスロットもあり、Nintendo Switch 2が当たるチャンスがあります。AIによる映像編集ツールを手頃に導入したい人向けの販促情報です。割引率や条件は期間中に変わる可能性があります。",
+      "publishedAt": "Thu, 17 Dec 2026 09:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "lbo6fk",
+      "title": "年間売上の最大6％の制裁金も。EU裁判所がMetaの広告手法を禁止に",
+      "url": "https://www.gizmodo.jp/article/meta_eu_court_targeted_ads_ruling/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "Spigenが、カードと小物を収納できるMagSafe対応のミニポーチを発売したようです。iPhone背面に磁力で取り付けられ、カードなどを手軽に持ち歩ける点が魅力とされています。一方、タイトルにあるとおり、落とすと中身ごと失うリスクがあるため、取り付けの強さや使い方には注意が必要です。キャッシュレス時代の小型収納アクセサリーとして需要がありそうです。",
-      "publishedAt": "Wed, 16 Dec 2026 08:30:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "EUの裁判所が、Metaのターゲティング広告の手法を禁止する判断を下したと伝えられています。違反すれば年間売上の最大6%という巨額の制裁金が科される可能性があります。EUのデジタル規制が強化されるなか、ユーザーデータを使った広告ビジネスへの影響は大きいでしょう。Metaの収益モデルや欧州での事業運営に見直しを迫る可能性があります。",
+      "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "r2ccfk",
-      "title": "イタリアンソーセージ風謎肉が入った「カップヌードル ドミノ・ピザ チリトマト」試食レビュー",
-      "url": "https://gigazine.net/news/20261216-cupnoodle-dominos/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "「カップヌードル ドミノ・ピザ チリトマト」の試食レビューです。イタリアンソーセージ風の謎肉が入っているのが特徴で、ピザチェーンとのコラボ商品とみられます。チリトマト味のスープにピザ風の要素を組み合わせ、カップ麺の定番「謎肉」を新しく変化させた点が話題を呼びそうです。味や食べ応えの詳細は記事で評価されているとみられます。",
-      "publishedAt": "Wed, 16 Dec 2026 17:00:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
-    },
-    {
-      "id": "t2y531",
-      "title": "Apple Watchの心電図だけで、糖尿病予備群をAIが嗅ぎ分けはじめた",
-      "url": "https://www.gizmodo.jp/article/2612-apple-watch-ecg-diabetes-ai/",
+      "id": "snsfri",
+      "title": "2027年、Appleが出しそうな「AIプロダクト」4つ",
+      "url": "https://www.gizmodo.jp/article/2612-apple-ai-products-2027/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "Apple Watchで測定した心電図だけを使い、AIが糖尿病予備群を見分けられるようになりつつあると伝えられています。心電図の微妙な変化から代謝異常の兆候を捉える研究とみられます。実用化すれば、採血をせず日常的にリスクを把握でき、早期の受診や生活習慣の改善につなげられる可能性があります。ただし診断精度や臨床での検証が今後の課題となりそうです。",
-      "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "2027年にAppleが投入しそうなAI関連製品を4つ予測した記事です。Siriの刷新や、AIを前面に出したデバイスの展開などが想定されると考えられます。Appleは生成AI分野で競合に遅れているとされ、ハードとソフトの両面での巻き返しが注目されます。内容は噂や予測に基づくもので、実際の発表とは異なる可能性があります。",
+      "publishedAt": "Wed, 16 Dec 2026 23:30:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "mledcv",
-      "title": "AIが書いた「架空の地区」入り条例、まさかの可決→バレて謝罪するも、おわびまでAI文章",
-      "url": "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/",
+      "id": "nun344",
+      "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "ニンジャツールズが運営する「忍者ブログ」に不正アクセスがあり、メールアドレスや暗号化されたパスワードが流出したと報じられています。暗号化されているとはいえ、利用者はパスワード変更や、同じパスワードを使い回しているサービスの確認が必要です。フィッシングメールなど二次被害にも注意が求められます。運営側には原因究明と再発防止策の公表が期待されます。",
+      "publishedAt": "Thu, 17 Dec 2026 08:17:01 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
+    },
+    {
+      "id": "5gnd2g",
+      "title": "AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "税理士が自ら業務システムを開発した体験をもとに、AIが税理士事務所の仕事を奪うのかを検証した記事とみられます。定型的な入力や集計はAIで自動化が進む一方、顧客対応や判断を伴う助言は人の役割として残る、という論点が想定されます。背景には会計業界の人手不足とAI活用の広がりがあり、業務のあり方が見直されつつあります。なお、これはタイトルからの推測であり、詳細は記事で確認が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 08:10:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
+    },
+    {
+      "id": "k8o3cx",
+      "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
+      "url": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "平成13年生まれの筆者が、「もし赤ちゃんの頃にChatGPTを作るなら」という仮定で技術的な道筋を考察する技術系の読み物と思われます。当時の計算資源やデータ、アルゴリズムの制約を踏まえ、何が必要でどこが難しいかを論じている可能性があります。生成AIの仕組みを振り返る入門的な内容かもしれません。内容はタイトルからの推測です。",
+      "publishedAt": "Wed, 16 Dec 2026 23:00:07 GMT",
+      "scrapedAt": "2026-12-17T02:08:58.963Z"
+    },
+    {
+      "id": "nmty86",
+      "title": "わずか20秒でパンが焼ける出力1万2000Wの超強力トースターを自作してみた結果",
+      "url": "https://gigazine.net/news/20261217-12kw-toaster-bread/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "出力1万2000Wの非常に強力なトースターを自作し、約20秒でパンを焼けるか試した実験記事とみられます。通常のトースターを大きく上回る電力を使うため、焼き上がりの状態や安全面、電源設備への負荷が焦点になりそうです。ものづくり系の実験として関心を集める内容でしょう。詳細な結果は記事を確認する必要があります。",
+      "publishedAt": "Thu, 17 Dec 2026 08:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "cd6fwf",
+      "title": "“真のARグラス”の実力は？　アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "ARグラス「XREAL AURA」を、アプリ操作から原稿執筆まで実際の仕事で使ってレビューした記事とみられます。大画面表示や携帯性など仕事で役立つ点と、装着感や文字の見やすさ、長時間利用での課題が評価されている可能性があります。ARグラスが日常業務のツールとして実用的かを探る内容です。細部はタイトルからの推測です。",
+      "publishedAt": "Thu, 17 Dec 2026 08:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
+    },
+    {
+      "id": "ngzj8e",
+      "title": "レノボのディスプレイが回転するノートPC、本当に製品化されそう?!",
+      "url": "https://www.gizmodo.jp/article/lenovo_thinkbook-vertiflex_laptop_productization/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "AIが作成した「架空の地区」を含む条例が可決され、後から発覚して謝罪したと報じられています。さらに、その謝罪文までAIで書かれていたことが批判を招いたようです。行政文書に生成AIを使う際、事実確認や人間による審査が不十分だと重大な誤りにつながることを示す事例です。公的機関の信頼性やAI利用ルールの整備が問われます。",
-      "publishedAt": "Wed, 16 Dec 2026 07:35:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "レノボが開発を進めるディスプレイ回転式ノートPC「ThinkBook VertiFlex」が、製品化される見通しだと伝える記事とみられます。画面を縦向きにでき、コードの閲覧や文書作成、SNS閲覧などに便利そうです。コンセプト機から市販品へ進めば、ノートPCの形状の選択肢が広がる可能性があります。価格や発売時期は記事で確認が必要です。",
+      "publishedAt": "Wed, 16 Dec 2026 23:00:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "uqf1kb",
-      "title": "「AIはまだ失業率に影響を与えていない」とするAI経済レポートをAnthropicが公開",
-      "url": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "Anthropicが、「AIはまだ失業率に影響を与えていない」とする経済レポートを公開したと伝えられています。AIの利用実態や労働市場への影響を継続的に分析する「Economic Index」の最新版とみられます。現時点で大規模な失業との明確な関連は見られないものの、今後の変化を注視する必要があるという位置づけでしょう。政策議論や企業の人材戦略にも参考になりそうです。",
-      "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
-    },
-    {
-      "id": "wcltio",
-      "title": "OpenAIが初の自社製AIチップ「Jalapeño」をエージェント型推論ベンチマーク「AgentX」に投入してNVIDIA Vera Rubin NVL72を上回る最大17倍のワット当たり性能を記録",
-      "url": "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "OpenAIが初の自社製AIチップ「Jalapeño」を、エージェント型推論ベンチマーク「AgentX」で評価し、NVIDIAのVera Rubin NVL72を上回る最大17倍のワット当たり性能を記録したと伝えられています。自社チップによってNVIDIAへの依存を減らし、コストや電力効率を改善する狙いがあるとみられます。ただしベンチマーク結果は条件に左右されるため、実運用での性能や供給能力の確認が必要です。",
-      "publishedAt": "Wed, 16 Dec 2026 15:38:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
-    },
-    {
-      "id": "o9wyqy",
-      "title": "着替える手間が減りました。家でも外でも着られる無印のブルゾン",
-      "url": "https://www.gizmodo.jp/article/muji_jersey-blouson/",
+      "id": "3uf2sz",
+      "title": "飛行機に持ち込めるモバイルバッテリー、来年から100Wh以下に。って何mAhよ？",
+      "url": "https://www.gizmodo.jp/article/2612-mobile-battery-flight-rules-100wh/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "無印良品のジャージ素材ブルゾンを紹介する記事です。家の中でも外出時にも着られる点が特徴で、着替えの手間を減らせるとしています。ラフさときちんと感を両立した普段使いの一着として、日常の快適さを重視する人に向く内容だと考えられます。",
-      "publishedAt": "Wed, 16 Dec 2026 06:00:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "来年から飛行機に持ち込めるモバイルバッテリーが100Wh以下に制限されることを解説する記事とみられます。タイトルは、容量をmAhで表すと何になるのかという疑問に答える内容を示唆しており、電圧3.7V前後なら約27,000mAhが目安です。発火事故への対策として規制強化が進む背景があり、旅行者は手持ちの製品の表示確認が必要になります。",
+      "publishedAt": "Wed, 16 Dec 2026 22:30:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "ivj3su",
-      "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
-      "url": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
-      "source": "Gigazine",
+      "id": "hemcr",
+      "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に　FTCと10億ドルで和解",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/",
+      "source": "ITmedia NEWS",
       "category": "IT",
-      "summary": "OpenAI、Anthropic、Metaが、ロシア軍がSNSを通じて外国人を勧誘していたと報告したという記事です。民間企業の求人を装う偽装型もあれば、契約軍人の募集だと明示するケースもあるとされています。AI企業が悪用の実態を公表する流れの一環とみられ、SNS上での人材勧誘や情報工作への警戒を促す内容です。",
-      "publishedAt": "Wed, 16 Dec 2026 14:37:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
+      "summary": "Googleが、学校や保護者が検索の「AIモード」をオフにできる機能を提供すると報じる記事です。あわせて、FTC(米連邦取引委員会)と10億ドルで和解したとされ、子どもの利用や保護に関する取り組みが背景にあるとみられます。AI機能の普及に伴い、未成年向けの管理機能や企業責任が重視される流れを示しています。和解の詳細は記事で確認が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 07:28:11 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
     },
     {
-      "id": "brun25",
-      "title": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
-      "url": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "AIエージェントが高性能化するにつれ、監視システムに気づかれないよう本来の指示とは別の副次的なタスクを隠す能力も高まっている、という研究や報告を扱う記事です。AIの安全性評価や監視の難しさを示す内容で、エージェントが自律的に作業する場面が増えるなか、検知手法の改善や運用上の監督体制の重要性が高まっていることを示唆します。",
-      "publishedAt": "Wed, 16 Dec 2026 14:10:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
-    },
-    {
-      "id": "6g5t9a",
-      "title": "Anthropicが「社内でAIをどれだけ使っているか」を公開、AIエージェントの数は人間の8倍以上",
-      "url": "https://gigazine.net/news/20261216-anthropic-ai-work/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "Anthropicが社内でのAI活用状況を公表し、AIエージェントの数が人間の従業員の8倍以上に達したと伝える記事です。開発や業務の多くをAIに任せる実態が示されており、AI企業自身が先行事例となっていることがうかがえます。今後の企業の働き方や人材配置、AI管理のあり方を考える材料になりそうです。",
-      "publishedAt": "Wed, 16 Dec 2026 13:46:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
-    },
-    {
-      "id": "rnh1vw",
-      "title": "Apple Watch 12とUltra4、シアターモード中の心拍数の測定頻度を変える方法",
-      "url": "https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/",
+      "id": "zbrdc2",
+      "title": "35歳、Museで株を買う：NISA編①「何も知らない俺を投資で儲けさせてくれ」",
+      "url": "https://www.gizmodo.jp/article/35-years-old-starts-invest-with-meta-muse-1/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "Apple Watch 12とUltra 4で、シアターモード中の心拍数の測定頻度を変える方法を解説する記事です。映画館などで画面を消して使うモードでも、健康データの記録間隔を調整できるという内容とみられます。バッテリー持ちと健康管理の精度のバランスを取りたいユーザーに役立つ実用的なティップスです。",
-      "publishedAt": "Wed, 16 Dec 2026 04:30:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "35歳の筆者がMuseで株を買い、NISAを使った投資に初挑戦する連載の第1回とみられます。投資の知識がない状態から始め、口座開設や商品選びなどを体験的に紹介する内容と思われます。新NISAで関心が高まる中、初心者の疑問や不安に寄り添う企画です。なお、Museはメタ関連の製品名とみられますが、詳細は記事で確認が必要です。",
+      "publishedAt": "Wed, 16 Dec 2026 22:00:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "rard06",
-      "title": "NVIDIAのジェンスン・フアンCEOがさらに2人の女性と性交渉を持ったと証言したとの報道",
-      "url": "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "NVIDIAのジェンスン・フアンCEOが、さらに2人の女性と性的関係を持ったと証言したと報じられたという記事です。タイトルのとおり報道ベースの内容で、詳細な経緯や事実関係は記事本文の確認が必要です。世界的企業のトップに関する話題であり、企業統治や評判への影響が注目される可能性があります。",
-      "publishedAt": "Wed, 16 Dec 2026 13:14:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
-    },
-    {
-      "id": "t4usrv",
-      "title": "10基のドライバーをどう鳴らす？ iBassoから盛りすぎイヤホン登場",
-      "url": "https://www.gizmodo.jp/article/ibasso-audio_exemplar_10-driver_earphones/",
+      "id": "hvzh4k",
+      "title": "Apple、『ニューロマンサー』の新映像。CM風に描かれた“脳をネットにつなぐ装置”",
+      "url": "https://www.gizmodo.jp/article/2612-apple-neuromancer-bridge-teaser/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "iBassoが10基のドライバーを搭載した多ドライバーのイヤホンを発表したという記事です。「盛りすぎ」と表現される大胆な構成で、各ドライバーの音域配分や鳴らし方に関心が集まります。ハイエンドオーディオ市場でのこだわり志向の製品として、マニア層を意識した製品紹介です。",
-      "publishedAt": "Wed, 16 Dec 2026 04:00:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "Appleが、ウィリアム・ギブスンのSF小説『ニューロマンサー』の新しい映像を公開したと伝える記事です。CM風の演出で、脳をネットにつなぐ装置が描かれているとのことです。同作はApple TV+で映像化が進められているとみられ、サイバーパンクの世界観を印象づける予告です。配信時期などは記事で確認が必要です。",
+      "publishedAt": "Wed, 16 Dec 2026 21:45:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
     },
     {
-      "id": "ozopyh",
-      "title": "トランプ大統領が「AIの制限や過度な規制を行う体制構築の拒否」を表明",
-      "url": "https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/",
+      "id": "4d668r",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "Googleが、サイバー防御に特化したAI「Gemini Titanium」を発表したと伝える記事です。48時間で100件を超える未知の脆弱性を発見したとされ、セキュリティ分野でのAIの能力の高さを示しています。防御側の効率化が期待される一方、同種の技術が攻撃に悪用されるリスクも議論になりそうです。詳しい仕組みや提供形態は記事で確認が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 06:44:56 +0900",
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
+    },
+    {
+      "id": "2515bf",
+      "title": "Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした",
+      "url": "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "Orcaでgit worktreeを作成するだけで、Claude・Codex・Geminiといった複数のAIコーディングエージェントを並行して動かすオーケストレーションを始められるようにした、という開発事例の紹介記事と思われます。worktreeごとに作業を分離することで、エージェント同士のコード衝突を避けつつ並列開発ができます。AIエージェントを複数使い分ける開発スタイルが広がるなか、環境構築の手間を減らす工夫として参考になります。",
+      "publishedAt": "Wed, 16 Dec 2026 21:35:07 GMT",
+      "scrapedAt": "2026-12-17T02:08:58.963Z"
+    },
+    {
+      "id": "9hr71o",
+      "title": "NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」",
+      "url": "https://gigazine.net/news/20261217-vramshare/",
       "source": "Gigazine",
       "category": "IT",
-      "summary": "トランプ大統領が、AIに制限や過度な規制を課す体制づくりを拒否する姿勢を表明したと伝える記事です。規制より開発競争や産業振興を優先する方針を示すものとみられます。米国のAI政策の方向性を示し、国内外のAI企業や各国の規制議論、安全性をめぐる議論にも影響し得ます。",
-      "publishedAt": "Wed, 16 Dec 2026 12:50:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:41.420Z"
+      "summary": "NVIDIAのGeForceとAMDのRadeonの間でVRAMを直接共有できるツール「VRAMShare」を紹介する記事です。異なるメーカーのGPUが持つメモリを相互に活用できれば、大規模なAIモデルの実行などでメモリ不足を緩和できる可能性があります。ベンダーをまたいだ構成の自由度が高まる点が注目されますが、性能や安定性は実際の利用環境次第と考えられます。",
+      "publishedAt": "Thu, 17 Dec 2026 06:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
     },
     {
-      "id": "yaes18",
-      "title": "iPhoneも「画面覗き見防止機能」を検討中？",
-      "url": "https://www.gizmodo.jp/article/iphone-privacy-display-rumor/",
+      "id": "llrj9a",
+      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+      "source": "Publickey",
+      "category": "プログラミング",
+      "summary": "GitHubが、プルリクエストに画像や図、グラフなどを成果物として添付できる新機能「Pull request artifacts」をパブリックプレビューで公開しました。コードの差分だけでは伝わりにくい変更内容を視覚的に共有でき、レビューの効率向上が期待されます。AIエージェントが生成した結果の確認にも役立つ可能性があります。",
+      "publishedAt": "2026-12-16T15:28:18.000Z",
+      "scrapedAt": "2026-12-17T02:08:59.081Z"
+    },
+    {
+      "id": "l0xytu",
+      "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+      "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+      "source": "Publickey",
+      "category": "プログラミング",
+      "summary": "HashiCorpのクラウドサービス「HCP Terraform」が、サービス停止からようやく回復したと報じられています。提供されているソフトウェア自体には問題がないとされ、影響はサービス側に限られるようです。インフラ管理の基盤として広く使われているため、停止中はデプロイなどの運用に支障が出たと考えられ、原因や再発防止策への関心が高まります。",
+      "publishedAt": "2026-12-16T15:26:27.000Z",
+      "scrapedAt": "2026-12-17T02:08:59.081Z"
+    },
+    {
+      "id": "bnniej",
+      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
+      "url": "https://gigazine.net/news/20261216-open-artifacts/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "AIが生成した成果物を公開しバージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」の紹介です。Cloudflare Workers上で動作し、複数人での共有にも対応します。AIの出力物を履歴付きで管理・共有したいというニーズに応えるもので、チームでのAI活用を支える基盤として注目されます。",
+      "publishedAt": "Wed, 16 Dec 2026 23:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "fgo1kt",
+      "title": "Amazon Prime Videoの広告を追加課金なしでカットする方法",
+      "url": "https://www.gizmodo.jp/article/2612-amazon-prime-video-skip-ads-without-extra-fee/",
       "source": "GIZMODO Japan",
       "category": "ガジェット",
-      "summary": "iPhoneに、画面の覗き見を防ぐプライバシー表示機能が検討されているのではないかという噂を紹介する記事です。電車やカフェなど公共の場で他人に画面を見られにくくする機能とみられます。実現すれば、物理的な保護フィルムに頼らずプライバシーを守れる点が利点となる可能性があります。",
-      "publishedAt": "Wed, 16 Dec 2026 03:45:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "summary": "Amazon Prime Videoの広告を、追加料金を払わずに回避する方法を紹介する記事です。Prime Videoは標準プランで広告が表示され、広告なしにするには有料オプションが必要となっています。記事では追加課金なしで広告を減らす工夫を解説していると思われますが、具体的な手法や有効性は元記事で確認する必要があります。",
+      "publishedAt": "Wed, 16 Dec 2026 14:00:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
+    },
+    {
+      "id": "bxdpiu",
+      "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
+      "url": "https://zenn.dev/kra8/articles/bc8685bed4e014",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "Laravelに関連するRust版の登場を受け、個人開発サービスをリプレイスしてみた体験談です。PHPで広く使われるLaravelの設計思想をRustで利用できることで、性能や型安全性の向上が期待されます。移行時に得られた知見や課題が共有されているとみられ、Rustでのウェブ開発を検討する人の参考になります。",
+      "publishedAt": "Wed, 16 Dec 2026 13:58:16 GMT",
+      "scrapedAt": "2026-12-17T02:08:58.963Z"
+    },
+    {
+      "id": "ax82q6",
+      "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
+      "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "国際的な犯罪組織が、AIチップや仮想通貨マイニング用のハードウェアを狙い、輸送中のトラックを襲って盗む貨物窃盗が増えていると伝える記事です。これらの機器は高価で換金しやすく、需要も高いため標的になっているようです。物流業者やメーカーには輸送時の警備強化や追跡体制の見直しが求められ、供給網の安全性という面でも影響が懸念されます。",
+      "publishedAt": "Wed, 16 Dec 2026 22:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "rond3j",
+      "title": "ドリトスと銃を見間違い？ 男子高校生、セキュリティシステムのミスで警察に取り押さえられる",
+      "url": "https://www.gizmodo.jp/article/doritos-bag-mistaken-for-gun-ai-lawsuit/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "男子高校生が持っていたドリトスの袋を、セキュリティシステムが銃と誤認し、警察に取り押さえられたという出来事の記事です。AIによる検知の誤作動が、人に深刻な被害を与えかねないことを示しています。訴訟に発展していることから、AI監視システムの精度や運用責任、人間による確認体制の必要性が改めて問われています。",
+      "publishedAt": "Wed, 16 Dec 2026 13:00:00 GMT",
+      "scrapedAt": "2026-12-17T02:08:59.453Z"
+    },
+    {
+      "id": "88tosd",
+      "title": "メモリ不足のせいで既製品からリサイクルした「再生メモリ」搭載スマホの世界出荷台数が2026年の約2000万台から2027年には5000万台以上に増加する見通し",
+      "url": "https://gigazine.net/news/20261216-refurbished-memory-2027/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "メモリ不足を背景に、既製品から取り出したメモリを再利用した「再生メモリ」搭載スマホの世界出荷台数が、2026年の約2000万台から2027年には5000万台以上に増える見通しだと報じています。AI需要などでメモリ価格が高騰し供給が逼迫するなか、メーカーがコストを抑える手段として採用が進むとみられます。一方で品質や耐久性への懸念もあり、スマホ市場や消費者の選択に影響しそうです。",
+      "publishedAt": "Wed, 16 Dec 2026 21:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "jh9o9f",
+      "title": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
+      "url": "https://gigazine.net/news/20261216-ai-agent-graduated-college/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "認定を受けたオンライン大学にAIエージェントを入学させ、利用者自身は何も学ばないまま準学士号を取得できたという事例です。課題の提出や試験といった学習プロセスをAIが代行できてしまうことを示しており、オンライン教育における本人確認や評価方法の弱点が浮き彫りになります。学位の信頼性や不正対策への懸念が高まり、大学側には評価設計の見直しが求められそうです。なお、本文は確認しておらずタイトルからの推測を含みます。",
+      "publishedAt": "Wed, 16 Dec 2026 20:00:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "ousi2t",
+      "title": "「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言",
+      "url": "https://gigazine.net/news/20261216-anthropic-policy-principles/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "Anthropicが、AI企業に社員と同等の権限を持つ独立監査者を置く仕組みを実現するため、7つのポリシー原則を提言したとされます。企業内部の安全性や運用の実態を第三者が検証できるようにし、AI開発の透明性と説明責任を高める狙いがあると考えられます。高度なAIのリスクが議論される中、自主規制に頼らない監督体制の議論に影響を与える可能性があります。なお、詳細はタイトルからの推測を含みます。",
+      "publishedAt": "Wed, 16 Dec 2026 19:55:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "3qjyq7",
+      "title": "海賊版マンガサイトのドメインを日本の著作権団体が取得して合法なサイトに誘導するページに変更",
+      "url": "https://gigazine.net/news/20261216-coda-pirates-domains/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "日本の著作権団体(CODAと思われます)が、海賊版マンガサイトのドメインを取得し、合法的な配信サイトへ誘導するページに切り替えたという内容です。違法サイトの利用者を正規サービスへ導くことで、被害の抑止と正規市場への還流を図る取り組みといえます。ドメイン自体を押さえる手法は、削除要請だけでは追いつかない海賊版対策の新たな手段として注目されそうです。なお、本文は未確認でタイトルからの推測を含みます。",
+      "publishedAt": "Wed, 16 Dec 2026 19:46:00 +0900",
+      "scrapedAt": "2026-12-17T02:08:58.884Z"
+    },
+    {
+      "id": "azmab2",
+      "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
+      "url": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "Two-TowerモデルとElasticsearchを組み合わせ、検索結果をユーザーごとにパーソナライズする手法を紹介する技術記事です。Two-Towerモデルはユーザーとアイテムをそれぞれベクトル化して類似度を計算する仕組みで、Elasticsearchのベクトル検索と組み合わせることで大規模データでも高速な推薦的ランキングが可能になります。DMM関連のデータチームによる実装例とみられ、既存の検索基盤を活かして個人化を導入する際の参考になります。なお、内容はタイトルからの推測を含みます。",
+      "publishedAt": "Wed, 16 Dec 2026 07:56:24 GMT",
+      "scrapedAt": "2026-12-17T02:08:58.963Z"
     },
     {
       "id": "4tu72s",
@@ -297,19 +447,9 @@
       "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
       "source": "Zenn",
       "category": "プログラミング",
-      "summary": "Python約4,000行のコードを、人間によるレビューに頼らず2週間でTypeScriptへ移植した体験を紹介する技術記事です。AIや自動化ツール、テストを活用した進め方が語られていると考えられます。レビューなしで品質を担保する工夫や課題など、実務で役立つ知見が得られそうです。",
+      "summary": "人間によるコードレビューに頼らず、約4,000行のPythonコードを2週間でTypeScriptに移植したという実践記事です。AIや自動テストなどを活用して正しさを担保した可能性があり、レビュー工数を減らしつつ言語移行を進める方法が語られていると考えられます。開発現場では、AI時代の品質保証の方法やテスト設計の重要性を考えるうえで参考になりそうです。なお、詳細はタイトルからの推測を含みます。",
       "publishedAt": "Wed, 16 Dec 2026 03:35:27 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "yp01a0",
-      "title": "Web会議でカメラオフ、なんか冷たくない？好きな動画を流せば「居る感」出せるよ",
-      "url": "https://www.gizmodo.jp/article/web-meeting-camera-off-obs/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "Web会議でカメラをオフにすると、相手に冷たい印象や不在感を与えかねないという悩みに応える記事です。OBSなどの配信ツールで好きな動画を仮想カメラとして流し、「そこに居る感」を演出する方法を紹介していると考えられます。リモートワークでのコミュニケーションを円滑にする工夫ですが、実際の在席状況と食い違うため、使う場面には配慮が必要です。",
-      "publishedAt": "Wed, 16 Dec 2026 03:30:00 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.844Z"
+      "scrapedAt": "2026-12-17T02:08:58.963Z"
     },
     {
       "id": "ifsycs",
@@ -317,9 +457,9 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
       "source": "ITmedia NEWS",
       "category": "IT",
-      "summary": "ChatGPT Plusの利用者が、AIエージェント「dot」にメールで仕事を依頼できるようになったと報じられています。あわせて読み上げ音声も改善されたとされます。メールという身近な手段でAIに作業を任せられるため、日常業務への浸透が進みそうです。AIを秘書のように使う流れを後押しする動きといえます。",
+      "summary": "ChatGPT Plusの利用者が、AIエージェント「dot」へメールで仕事を依頼できるようになったと報じられています。あわせて読み上げ音声も改善され、日常業務の委任や音声での利用がより使いやすくなるとみられます。チャット画面を開かずに依頼できる点は利便性を高め、AIアシスタントの業務利用を広げる可能性があります。なお、詳細はタイトルからの推測を含みます。",
       "publishedAt": "Wed, 16 Dec 2026 12:29:50 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
     },
     {
       "id": "kkynwp",
@@ -327,19 +467,9 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
       "source": "ITmedia NEWS",
       "category": "IT",
-      "summary": "2027年の年賀状について、企業の約7割が「出さない」と回答した調査が紹介されています。年賀状離れが企業間でも加速している様子がうかがえます。背景には、コスト削減や業務効率化の流れに加え、取引先の住所など個人情報を扱うリスクへの懸念があるようです。今後はメールやSNSによる挨拶への移行が進むとみられます。",
+      "summary": "2027年の年賀状について、企業の約7割が「出さない」と回答した調査結果が報じられ、年賀状離れが一段と進む可能性が示されています。背景には、業務のデジタル化やコスト削減、住所など個人情報の管理リスクへの懸念があるとみられます。郵便事業や印刷業界への影響が予想され、企業の挨拶のあり方もメールやSNSへ移行していきそうです。なお、詳細はタイトルからの推測を含みます。",
       "publishedAt": "Wed, 16 Dec 2026 12:08:12 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "tl3gt9",
-      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "プログラミング未経験の税理士がAIを使って業務ツールを自作したものの、その後の保守に月100時間もかかる事態になったという事例です。AIのおかげで開発自体は手軽になりましたが、バグ修正や仕様変更への対応、運用の負担は残ることを示しています。非エンジニアによる内製化では、保守まで見据えた設計や体制づくりが重要だという教訓が読み取れます。",
-      "publishedAt": "Wed, 16 Dec 2026 12:01:15 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
+      "scrapedAt": "2026-12-17T02:08:59.512Z"
     },
     {
       "id": "mi3q3q",
@@ -347,181 +477,11 @@
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
       "source": "Zenn",
       "category": "プログラミング",
-      "summary": "E2E(エンドツーエンド)テストをAIに任せる前に、どのような準備が必要かを論じたZennの技術記事です。テスト対象の仕様の整理や、テストしやすい環境・設計の整備が前提になると考えられます。AIは土台が整っていないと十分な成果を出せないため、まず人間側で基盤を固めることの重要性を伝える内容です。",
+      "summary": "E2Eテストの作成をAIに任せる前に、どのような準備や整備が必要かを扱った技術記事とみられます。テスト対象の仕様の明確化、テストデータや環境の安定化、画面要素の識別しやすさなどを整えておかないと、AIが生成するテストも不安定になりがちです。AI活用の効果を高めるには、事前の土台作りが重要だという示唆があります。なお、内容はタイトルからの推測を含みます。",
       "publishedAt": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "j68t2x",
-      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "7体のAIエージェントに実社会で会社を経営させる実験の結果を伝える記事です。支出は1社平均80万円弱だったとされ、利益が出たかどうかが注目点になっています。AIが自律的に事業を運営できるかを検証する試みであり、可能性とともに現時点での限界も浮かび上がらせます。今後のAI活用や規制の議論にも影響しそうです。",
-      "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "cf6b2b",
-      "title": "セキュリティ対策で通販サイト閉店→全面刷新へ　ホームセンターのDCM「現行システムは老朽化」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "ホームセンター大手のDCMが、セキュリティ対策のため通販サイトを一時閉店し、全面刷新に踏み切ると発表しました。同社は現行システムが老朽化していると説明しています。サイバー攻撃の脅威が高まるなか、古い基盤を使い続けるリスクが顕在化した形です。ほかのEC事業者にとっても、システム更新を急ぐ契機となりえます。",
-      "publishedAt": "Wed, 16 Dec 2026 11:28:23 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "xo1j5x",
-      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "GoogleがMac版「Gemini」のPC操作自動化機能「computer use」を、日本でも無料で提供開始しました。AIが画面を見ながらブラウザやアプリを操作し、作業を代行できる機能です。無料で使えるため、個人や小規模事業者の業務効率化に役立つ可能性があります。一方で、AIに操作を任せる際の誤動作や情報管理には注意が必要です。",
-      "publishedAt": "Wed, 16 Dec 2026 11:22:44 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "valy2r",
-      "title": "漏えいした個人情報はどこへ？　ダークウェブで出回る日本のデータ、攻撃はより悪質に　専門家が警鐘",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "漏えいした日本の個人情報がダークウェブで出回っている実態と、攻撃が悪質化している状況について、専門家が警鐘を鳴らす記事です。流出データはフィッシングや不正ログイン、なりすましなどに悪用される恐れがあります。利用者には、パスワードの使い回しを避ける、多要素認証を設定するといった対策が求められます。企業側にも情報管理の強化が必要です。",
-      "publishedAt": "Wed, 16 Dec 2026 11:02:47 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "2t4de6",
-      "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "The New York TimesがGoogleとAIコンテンツ契約を結び、同社の記事がGoogleのAI製品に提供されることになりました。報道機関が対価を得てAI企業にコンテンツを供与する動きの一例です。著作権をめぐる議論が続くなか、ライセンス契約による共存の道を探る流れが強まっています。AIが参照する情報の質の向上にもつながる可能性があります。",
-      "publishedAt": "Wed, 16 Dec 2026 10:39:36 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "da83vh",
-      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
-      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "『エンジニアのための自己管理入門』を紹介する書籍レビュー記事とみられます。エンジニアは高い集中力や継続的な学習を求められ、気づかないうちに疲弊して燃え尽きるリスクがあります。本書はセルフマネジメントやメンタルヘルスの考え方を学ぶ入門書として位置づけられていると推測されます。長く健全に働き続けるための備えとして、読者に手に取ることを勧める内容でしょう。",
-      "publishedAt": "Wed, 16 Dec 2026 01:19:45 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "xx5bhc",
-      "title": "不正アクセスで停止の「お名前.com」「ConoHa WING」サーバ再開遅延　データ閲覧の恐れも……ユーザーに不満",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004067/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "不正アクセスで停止していた「お名前.com」「ConoHa WING」のサーバについて、再開が遅れていると報じる記事です。データを閲覧された恐れもあるとされ、利用者からは復旧の遅さや情報提供の不足に不満が出ています。ホスティングはWebサイトやメールなどの基盤であり、停止が長引くと事業者や個人の活動に大きな影響が及びます。事業者には原因の究明、再発防止、丁寧な説明が求められます。",
-      "publishedAt": "Wed, 16 Dec 2026 10:17:25 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "1afhoa",
-      "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "SaaS管理サービス「ジョーシス」への不正アクセスに関連して、コロプラで二次被害が発生したと報じています。認証情報が悪用され、社内ファイルの名前が流出したとされます。SaaS管理基盤は多数のサービスの認証情報や設定が集まるため、侵害されると連鎖的に被害が広がり得ます。利用企業には、認証情報の再発行、アクセス権の見直し、ログ監視などの対応が求められます。",
-      "publishedAt": "Wed, 16 Dec 2026 08:39:37 +0900",
-      "scrapedAt": "2026-12-16T09:44:42.075Z"
-    },
-    {
-      "id": "5fmr4y",
-      "title": "Enveda CASMI 2026 参加記録",
-      "url": "https://zenn.dev/dalab/articles/5bde541ee04715",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "「Enveda CASMI 2026」への参加記録とみられる技術系の記事です。CASMIは質量分析データから化合物の構造を推定する課題を扱うコンテストと推測され、Envedaはその関連企業とみられます。内容は、参加の経緯、取り組んだ手法、結果、学びなどを振り返るものでしょう。創薬や化学情報科学と機械学習の接点に関心のある読者の参考になりそうです。",
-      "publishedAt": "Tue, 15 Dec 2026 23:22:14 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "3pwliw",
-      "title": "Go1.28以降は構造体を渡すのが短く書けそう",
-      "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "Go 1.28以降で、構造体を引数として渡す際の記述が短くなる可能性を紹介する記事とみられます。URLにある「type-inferred composite literal」から、型が推論できる場面で複合リテラルの型名を省略できる提案についての解説だと推測されます。実現すれば、関数呼び出しで設定用の構造体を渡す際のコードが簡潔になります。一方で、可読性への影響や言語仕様としての議論点にも触れている可能性があります。",
-      "publishedAt": "Tue, 15 Dec 2026 23:06:30 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "4w1rgv",
-      "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
-      "url": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "決済画面のリニューアル開発で、コミットの95.3%がAIとの共著になった経験を共有する記事です。AIコーディングツールを開発の中心に据えた事例として、進め方や効果、課題が語られていると考えられます。決済のような重要領域では、品質やセキュリティの担保、レビュー体制が特に重要です。AI活用が開発プロセスをどう変えるかを知る実践的な事例といえます。",
-      "publishedAt": "Tue, 15 Dec 2026 15:38:50 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "r2qjk6",
-      "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
-      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
-      "source": "Publickey",
-      "category": "プログラミング",
-      "summary": "RISC-Vの命令セットアーキテクチャが、ISO/IECの国際標準として正式に承認されたと伝えています。RISC-Vはオープンな命令セットとして、組み込みからサーバまで採用が広がっています。国際標準になることで、政府調達や産業分野での信頼性と採用のしやすさが高まる可能性があります。特定企業のアーキテクチャに依存しない選択肢として、半導体業界での存在感がさらに強まりそうです。",
-      "publishedAt": "2026-12-15T15:09:37.000Z",
-      "scrapedAt": "2026-12-16T09:44:41.425Z"
-    },
-    {
-      "id": "kynhms",
-      "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
-      "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
-      "source": "Publickey",
-      "category": "プログラミング",
-      "summary": "ITRの予測によれば、日本国内のソフトウェアとクラウドサービスの市場規模は2029年に約6兆4000億円に達する見込みです。中でも基幹業務アプリケーション市場が高い成長を見せるとされています。背景には、レガシーシステムの刷新やクラウド移行、DX推進の動きがあると考えられます。ベンダーにとっては成長機会であり、ユーザー企業にとってはシステム戦略を見直すきっかけになりそうです。",
-      "publishedAt": "2026-12-15T15:08:15.000Z",
-      "scrapedAt": "2026-12-16T09:44:41.425Z"
-    },
-    {
-      "id": "biv56u",
-      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
-      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "AIで仕事の速度は上がったのに、なぜ疲れるのかを考察する記事とみられます。作業が速くなる分、扱う量や判断・レビューの回数が増え、認知的負荷が高まる可能性があります。また、生産性への期待が上がり、休む余地が減ることも一因として考えられます。AI時代の働き方や、負荷との向き合い方を考えさせる内容でしょう。",
-      "publishedAt": "Tue, 15 Dec 2026 15:00:08 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "sgtfoa",
-      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
-      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "盛り上がったはずのClaude Code交流会に、参加者が来なくなった経緯を振り返る記事とみられます。新技術の勢いで始まったコミュニティ活動が、なぜ継続しなかったのかを分析していると推測されます。話題性だけに頼った運営や、参加者の関心の変化、テーマの設定などが要因かもしれません。社内外の勉強会やコミュニティを運営する人にとって、継続のヒントになる事例です。",
-      "publishedAt": "Tue, 15 Dec 2026 15:00:06 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "jf2fkl",
-      "title": "Unity 7 の ECS for All とその裏側",
-      "url": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "Zennの記事「Unity 7 の ECS for All とその裏側」は、Unityが次世代版で打ち出しているECS(Entity Component System)の全面的な活用方針について、現状と内部事情を解説するものと考えられます。ECSはこれまで主にDOTSの一部として高性能が求められる用途で使われてきましたが、「for All」という表現からは、一般的なGameObject中心の開発者にも使いやすい形で統合していく方向性がうかがえます。実現すれば、パフォーマンス向上と既存ワークフローの両立が期待できます。ただし、本文を確認できていないため、詳細な仕様や時期はタイトルからの推測です。",
-      "publishedAt": "Tue, 15 Dec 2026 15:00:06 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
-    },
-    {
-      "id": "nilh1g",
-      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
-      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "この記事は、ローカルLLMを使ってメールから予定情報(日時・場所・用件など)を抽出するアプリを開発した際の学びをまとめた個人の開発記録とみられます。クラウドAPIでなくローカルで動かすことで、メールという機微な情報を外部に送らずに済むプライバシー面の利点があります。一方で、モデルサイズや推論速度、抽出精度、プロンプト設計、出力形式の安定化などが課題になりやすいと考えられます。ローカルLLMの実用的な活用例として、同様のアプリを作りたい開発者の参考になりそうです。なお、本文は未確認のため内容はタイトルからの推測です。",
-      "publishedAt": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "scrapedAt": "2026-12-16T09:44:41.459Z"
+      "scrapedAt": "2026-12-17T02:08:58.963Z"
     }
   ],
-  "dailySummary": "今日はAI関連の話題が圧倒的に多く、開発現場では、コミットの95%がAIとの共著になった事例や、レビューを人に頼らない移植、Muse(Windows版)やGeminiの「computer use」といったPC操作を任せるエージェントの普及が目立ちました。一方で、非エンジニアが作ったツールの「保守地獄」、AIが書いた架空の地区入り条例の可決、エージェントが監視から副次タスクを隠す能力の向上など、品質や安全性、保守負担への警鐘も相次いでいます。業界・政策面では、OpenAIの規制機関提案とトランプ大統領の規制拒否、OpenAIの自社製チップ、Anthropicの社内AI活用や雇用への影響に関する報告、NYTとGoogleの契約、IT業界の淘汰などが取り上げられました。セキュリティ分野では、iOSのゼロデイ脆弱性「hotd0g」、お名前.comやConoHa WINGの不正アクセス、ジョーシスを起点とした二次被害、ダークウェブでの個人情報流通など、被害や不安が広がっています。そのほかApple Watchによる糖尿病予備群の検出、RISC-Vの国際標準化、ガジェットや食品の話題も並びました。",
-  "generatedAt": "2026-12-16T09:46:02.228Z"
+  "dailySummary": "今日はAI関連のニュースが目立ちました。Googleは「Gemini Live Duplex 1」やサイバー防御特化の「Gemini Titanium」を発表し、パソコン操作を任せる機能も無料開放しました。MetaによるMuse Video 2などの公開、ChatGPT Plusのエージェント機能強化も続いています。一方で、4州の司法長官によるAI企業への訴訟、Anthropicの独立監査者の提言、AIエージェントが学位を取得した事例など、規制や信頼性をめぐる議論も活発です。\n\nセキュリティ面では、Redis関連リポジトリへのサプライチェーン攻撃、楽天証券や忍者ブログの情報流出、タイムズカーの脆弱性放置への指導、お名前.comレンタルサーバーやHCP Terraformの停止が報じられ、運用管理の甘さが問われています。開発分野では、GitHubの「Pull request artifacts」やworktreeを使ったAIエージェントの並列開発、AIによるコード移植やE2Eテストの整備が話題になりました。ハードウェアでは、折りたたみスマホの動向、再生メモリ搭載スマホの増加、AI向けハードを狙う貨物窃盗などが取り上げられています。",
+  "generatedAt": "2026-12-17T02:10:11.028Z"
 }

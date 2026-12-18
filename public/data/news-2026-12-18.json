@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "qgsz0a",
+      "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "デジタル庁が公開した「AI駆動開発実践ガイドブック」を紹介する記事です。確定済みのテストコードはAIに変更させない、という方針が示されており、AIが勝手にテストを書き換えて品質保証が崩れる事態を防ぐ狙いがあると考えられます。Claude Codeの権限設定例も収録され、行政や民間の開発現場でAIを安全に使うための実務的な指針になりそうです。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "7c0ubc",
+      "title": "なんとかbookで安くてうまい！自作OSテスト環境構築のススメ - /var/log/hikalium",
+      "url": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "自作OSの開発に使うテスト環境を、安価な「なんとかbook」で構築する方法を紹介するブログ記事です。中古や低価格のノートPCなどを実機テストに使えば、エミュレータだけでは見つけにくいハードウェア依存の問題を確認できます。低コストで手軽に環境を整えられるため、OS自作に興味のある人の入門のハードルを下げる内容と考えられます。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "qaaws0",
+      "title": "AI駆動開発実践ガイドブック",
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "デジタル庁が公開したAI駆動開発の実践ガイドブックのPDF本体です。政府系の開発でAIを活用する際の進め方や注意点、ルールを体系的にまとめた資料と見られます。AI活用の標準的な考え方を示すことで、行政システムの開発や調達の品質を高め、民間にも参考にされる可能性があります。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "fmyoym",
+      "title": "自作RDBで学ぶストレージ管理",
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "自作のリレーショナルデータベースを通じて、ストレージ管理の仕組みを学ぶZennの記事です。ページ構造やディスクへの読み書き、バッファ管理といった、DBの内部で重要な要素を実装しながら理解できる内容と考えられます。普段は意識しにくいデータベースの内部動作を理解することは、性能改善や設計判断にも役立ちます。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "tfvi8r",
+      "title": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
+      "url": "https://note.com/hideaki_isono/n/n1ac7f7496349",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "E2Eテストツール「e2e」を選ぶ理由を、成り立ちやコンセプト、Playwrightとの違いから整理したnote記事です。両者の思想や適した用途を比べることで、テスト自動化ツールの選定基準を考える材料になります。チームの状況に合ったE2Eテスト基盤を選ぶ際の参考になる内容です。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "vd0r4f",
+      "title": "ヘビメタバンド、死亡率高いパートは「ボーカル」　ギターの1.25倍 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "ヘビーメタルバンドでは、ボーカルが最も死亡率の高いパートだとする研究結果を伝える日本経済新聞の記事です。死亡率はギターの1.25倍とされています。激しいパフォーマンスや生活習慣などが要因として考えられますが、詳細は元記事の確認が必要です。ミュージシャンの健康問題に関心を向けさせる話題です。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "cas7w1",
+      "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+      "url": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "使うほど成長するとされるAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場したと伝えるGIGAZINEの記事です。スマホから手軽にエージェントを操作できるようになり、外出先でも作業を任せやすくなると考えられます。AIエージェントの利用場面がPCからモバイルへ広がる動きの一例です。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "avmx3s",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "CloudflareのMCPサーバーをClaudeに接続し、不正アクセスの調査を一度の質問で済ませる方法を紹介する記事です。ログや設定の確認を自然言語で依頼でき、調査にかかる時間と手間を減らせます。セキュリティ運用にAIを組み込む実践例であり、インシデント対応の効率化に役立つ可能性があります。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "lt301d",
+      "title": "Rex というターミナルが最高だった",
+      "url": "https://tellme.tokyo/post/2026/12/16/rex/",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "「Rex」というターミナルアプリを使ってみた感想を、高く評価して紹介する記事です。具体的な機能は本文で確認が必要ですが、操作性や作業効率の面で優れていると感じたようです。開発者にとってターミナルは毎日使う道具であり、新しい選択肢として注目される可能性があります。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "gs5eud",
+      "title": "算術テンソル幾何学／AIが切り拓いた数学の新天地｜柴崎（銀河企画；ゲーム開発＋出版社）",
+      "url": "https://note.com/sbskgng/n/ne58067c9181f",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "「算術テンソル幾何学」という数学分野を題材に、AIが数学研究に開く新たな領域を論じるnote記事です。AIが定理の探索や証明、概念の整理を支援することで、新しい研究分野の開拓につながる可能性を示しているようです。数学研究にAIがどう関わるかを考える材料になる内容です。",
+      "publishedAt": "2026-12-18T01:19:25.509Z",
+      "scrapedAt": "2026-12-18T01:19:25.509Z"
+    },
+    {
+      "id": "8k7udb",
+      "title": "想い出が詰まったビデオテープ、PCなしで手軽にデジタル化できます",
+      "url": "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "ビデオテープをPCなしでデジタル化できる機器・手段を紹介する記事です。VHSなどの古いテープは経年劣化が進むため、家庭に眠る思い出の映像を保存したい人にとって需要が高まっています。PCの操作に不慣れな人でも手軽に取り込める点が利点と考えられます。ただし本文は未確認のため、具体的な製品仕様は記事で確認が必要です。",
+      "publishedAt": "Fri, 18 Dec 2026 01:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "k18ntq",
+      "title": "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004159/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "Adobeの担当者へのインタビューを通じて、動画編集ソフトPremiereに搭載されたAIアシスタントの狙いや意義を探る記事です。動画編集の作業効率化や初心者の敷居を下げることが目的と推測されます。生成AIの編集ツールへの統合が進む中、Adobeの戦略を知る手がかりになります。詳細は記事本文で確認が必要です。",
+      "publishedAt": "Fri, 18 Dec 2026 09:00:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "tkamqv",
+      "title": "「Muse Charm」が待ちきれないので、Apple WatchでMuseを飼い始めました",
+      "url": "https://www.gizmodo.jp/article/a1278de0-8dde-467a-8ebc-a5e34baaf548/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "Muse Charmの発売を待ちきれない筆者が、Apple Watch上でMuseを育てる体験を紹介する記事です。Muse Charmはキャラクターを育てる系のガジェットやアプリと推測されます。代替手段として手持ちのスマートウォッチで遊ぶ、軽い読み物と思われます。詳細は本文を確認してください。",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "xsy0l6",
+      "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+      "url": "https://gigazine.net/news/20261218-ai-miserable/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "現在のAIが人間の自律性、集中力、柔軟性を損なっているという指摘を紹介する記事です。AIへの依存が思考力や注意力を弱めるのではないかという懸念が背景にあります。利便性の一方で、AIの設計や使い方を見直す必要性を示唆する内容と考えられます。",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "lyfr8n",
+      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "2026年に向けて、この1年のAIトレンドを振り返る記事です。タイトルからは、AIエージェントが一部の専門家だけでなく誰もが使うものへ広がったことが主題とうかがえます。業務や日常での活用が進み、企業のサービス開発にも影響を与えた1年だったといえそうです。個別の動向は本文で確認が必要です。",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "jc7b7x",
+      "title": "SNSからリアルな交流へ。近所のイベントを共有するMetaの新アプリ「IRL」",
+      "url": "https://www.gizmodo.jp/article/meta-irl-app/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "Metaが近所のイベント情報を共有する新アプリ「IRL」を公開したという記事です。SNS上の交流にとどまらず、実際の対面での交流を促す狙いがあるようです。地域コミュニティやリアルな体験への関心の高まりを背景にしていると考えられます。機能の詳細や提供地域は本文で確認が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 23:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "yeg7w3",
+      "title": "SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "SBI系が提供する銀行アプリに不正アクセスがあり、脆弱性の修正が間に合わなかった5行で口座番号やトークンなどが漏えいした可能性があるという報道です。トークンが含まれる場合、なりすましなど二次被害の懸念があります。利用者は公式の案内を確認し、不審な取引に注意する必要があります。金融機関のアプリ脆弱性対応の難しさも浮き彫りになりました。",
+      "publishedAt": "Fri, 18 Dec 2026 07:58:58 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "shextu",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "コナミの通販サイトから、23年分・最大224万件の顧客情報が流出した可能性があるという報道です。配送情報やゲームのデジタルコードも含まれるとされ、フィッシングや不正利用のリスクがあります。長期間のデータ保持のあり方も問われそうです。該当する利用者は公式発表に注意し、不審な連絡に警戒してください。",
+      "publishedAt": "Fri, 18 Dec 2026 07:15:28 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "s1fk5h",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "ClaudeにPC上のほぼすべてのアプリへ音声で文章を入力できる「クイック入力」機能が加わったという記事です。さらに対面会話の音声翻訳にも対応するとされています。キーボード入力の手間を減らし、AIアシスタントを日常の作業に深く組み込む動きと考えられます。対応環境の詳細は本文で確認が必要です。",
+      "publishedAt": "Fri, 18 Dec 2026 07:10:50 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "cciopy",
+      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+      "url": "https://gigazine.net/news/20261218-opensky/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "OpenAIのSkydiveと同様のことができる、無料のオープンソースツール「Opensky」の紹介です。macOS、Windows、Linuxで動作し、ChatGPTやGemini Liveを使って音声やテキストでデスクトップを操作できます。OllamaやWhisperを使えばオフラインでも動作するため、プライバシーやコストを重視する人にも向きます。AIによるPC操作の選択肢が広がる事例です。",
+      "publishedAt": "Fri, 18 Dec 2026 07:00:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "pig7os",
+      "title": "物をつかんだ手応えまで再現。ロボットの操縦、ここまできたか…",
+      "url": "https://www.gizmodo.jp/article/v-sido-bilateral-topodualarm-robot-kit/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "触覚フィードバック(手応え)まで再現できる双方向制御(バイラテラル)方式のロボット操縦キットが紹介されている記事です。V-Sidoの技術を使い、操作者が物をつかんだ感触を手元で感じながらロボットアームを動かせるとみられます。遠隔操作の精度が上がるため、危険作業や遠隔地での作業、ロボット研究・教育での活用が期待されます。ただし本文は未確認のため、詳細な仕様や価格はタイトルからは分かりません。",
+      "publishedAt": "Thu, 17 Dec 2026 22:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "aeylh8",
+      "title": "AIで「以前は手を出せなかった問い」に取り組める。約3分の2がそう回答した、研究者への調査",
+      "url": "https://www.gizmodo.jp/article/2612-ai-research-new-questions/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "研究者を対象にした調査で、約3分の2が「AIのおかげで以前は手を出せなかった問いに取り組める」と答えたという内容です。AIがデータ解析、文献調査、コード作成などの負担を減らし、研究の幅を広げていることがうかがえます。一方で、結果の信頼性や検証方法といった課題も議論されている可能性があります。AIが研究の進め方そのものを変えつつあることを示す調査といえます。",
+      "publishedAt": "Thu, 17 Dec 2026 21:35:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "qg48ae",
+      "title": "8文字で読む遺伝暗号とは…？クロードが「生物学の仮説」を大量に見つけてきた件",
+      "url": "https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "AnthropicのAI「Claude」が、遺伝暗号に関する生物学の仮説を大量に見つけ出したという話題です。タイトルの「8文字で読む遺伝暗号」は、通常の3文字(コドン)単位とは異なる読み方の可能性を指すとみられますが、詳細はタイトルだけでは断定できません。AIが大量の仮説を生成し、研究者の探索を助けるという科学研究での活用例として注目されます。生成された仮説は実験による検証が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 21:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "ia0qvw",
+      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "Cloudflare WorkersのOIDC Bindingsを実際に試した体験記とみられる記事です。OIDCを使うことで、長期的なシークレットを持たずに外部サービスへ認証する仕組みを実現できる可能性があります。セキュリティ向上や秘密情報管理の簡素化につながる点が利点です。設定手順や動作確認、注意点が実践的にまとめられていると考えられます。",
+      "publishedAt": "Thu, 17 Dec 2026 16:26:54 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    },
+    {
+      "id": "125lok",
+      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+      "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+      "source": "Publickey",
+      "category": "プログラミング",
+      "summary": "WebアプリのホスティングサービスRailwayが、静的Webサイトのホスティングを無料で提供する方針を発表しました。個人開発者や小規模プロジェクトにとって、気軽に公開できる選択肢が増えます。Vercel、Netlify、Cloudflare Pagesなど既存サービスとの競争も強まりそうです。無料提供を入口に、バックエンドやデータベースを含む有料利用へ誘導する狙いもあると考えられます。",
+      "publishedAt": "2026-12-17T15:14:45.000Z",
+      "scrapedAt": "2026-12-18T01:19:24.375Z"
+    },
+    {
+      "id": "zcnho1",
+      "title": "ローカルLLMのコーディングエージェントを試してみた",
+      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "ローカルで動かすLLMをコーディングエージェントとして使ってみた検証記事です。クラウドAPIに頼らないため、コードを外部に送らずに済み、プライバシーやコスト面で利点があります。一方で、モデルの性能やマシンの要件、応答速度、ツール呼び出しの安定性などが課題になりやすい分野です。実用性や向き不向きについての所感がまとめられていると考えられます。",
+      "publishedAt": "Thu, 17 Dec 2026 15:00:05 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    },
+    {
+      "id": "23aeu1",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "Cloudflareの公式MCPサーバーをClaudeに接続し、不正アクセスの調査を一度の質問で済ませる方法を紹介する記事です。ログや設定をAIが直接参照できるため、ダッシュボードを何度も操作する手間を減らせます。セキュリティ調査の効率化に役立つ実践例です。ただし、AIに与える権限の範囲や結果の確認には注意が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 14:04:30 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    },
+    {
+      "id": "31ihtt",
+      "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+      "url": "https://gigazine.net/news/20261217-orca/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "複数のAIエージェントを並列実行でき、スマホからも作業を続けられる開発環境「Orca」の紹介です。ノーコードではなく、開発者自身がAIを使いこなすことを前提に設計されている点が特徴とされています。複数タスクを同時に進められるため、開発の生産性向上が期待されます。AIエージェント時代の開発ツールの一つとして注目されます。",
+      "publishedAt": "Thu, 17 Dec 2026 23:00:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "ozlljg",
+      "title": "洗濯機の「ドンドン音」は自力で消せる。取り付け5分で静かになった",
+      "url": "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "洗濯機から出る「ドンドン」という音(ウォーターハンマー現象)を、自分で対策できるという記事です。取り付けに5分ほどかかる部品などで、水流が急に止まる際の衝撃を和らげ、静かになったと報告しています。集合住宅などで騒音に悩む人には手軽な対処法になりえます。ただし、対応する部品や取り付け方法は住環境によって異なる可能性があります。",
+      "publishedAt": "Thu, 17 Dec 2026 14:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "fkph7j",
+      "title": "太陽の黒点同士をぶつけてみたら、とんでもない爆発が起きた",
+      "url": "https://www.gizmodo.jp/article/sunspot_collision_solar-flare-simulation/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "太陽の黒点同士が衝突するシミュレーションを行ったところ、非常に大きな爆発(フレア)が発生したという研究の紹介です。黒点周辺の磁場が干渉することで、蓄えられたエネルギーが急激に放出される仕組みの理解に役立ちます。太陽フレアは通信障害や停電など地球にも影響を及ぼすため、予測精度の向上につながる可能性があります。",
+      "publishedAt": "Thu, 17 Dec 2026 13:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "ig2o9a",
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "住所を持たずに配送できる仕組みを、決済トークンの考え方を応用して設計するという技術解説記事と考えられます。通販などでは配送のたびに住所や氏名を事業者へ渡す必要があり、漏えい時のリスクが課題でした。トークン化で事業者が個人情報を保持せずに済めば、情報流出の被害を抑えられる可能性があります。ただし、タイトルのみからの推測で、詳細な仕様は記事本文の確認が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 12:46:58 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    },
+    {
+      "id": "6etco",
+      "title": "南極大陸、たった1ヶ月で海氷が130万平方キロ減。海氷面積のワースト記録を更新",
+      "url": "https://www.gizmodo.jp/article/antarctic-sea_ice_record_low/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "南極大陸周辺の海氷面積がわずか1ヶ月で約130万平方キロ減少し、観測史上ワーストの記録を更新したと伝えられています。海氷は太陽光を反射して地球の気温調節に寄与するため、減少は温暖化を加速させる恐れがあります。また、ペンギンやオキアミなど生態系への影響や、棚氷の不安定化も懸念されます。気候変動の深刻さを示す事例として注目されます。",
+      "publishedAt": "Thu, 17 Dec 2026 12:30:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "zig9rx",
+      "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
+      "url": "https://gigazine.net/news/20261217-cve-2026-86990-camera-permission-bypass-ios/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "iPhoneで、カメラへのアクセス許可を与えていないアプリでも映像を取得できてしまう脆弱性が見つかったと報じられています。CVE番号が付与されたものとみられ、プライバシー保護の根幹である権限管理を回避できる点が深刻です。悪用されると無断で盗撮される恐れがあります。ユーザーはiOSを最新版に更新し、Appleの修正対応を確認することが重要です。",
+      "publishedAt": "Thu, 17 Dec 2026 21:00:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "3r8dhi",
+      "title": "水を大量消費するデータセンター、ついに自分で水を作り始める",
+      "url": "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "大量の水を冷却に消費するデータセンターが、サーバーの排熱を利用して自ら水を生み出す取り組みを始めたという内容と思われます。AI需要の拡大でデータセンターの水使用量が地域の水資源を圧迫するとの批判が高まっており、その対策の一つとみられます。実用化されれば環境負荷の低減や立地の自由度向上につながる可能性があります。ただし、生成できる水量や効率などは本文で確認が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 12:00:00 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.853Z"
+    },
+    {
+      "id": "bfudk2",
+      "title": "「地球上で最も恐ろしいウイルス」とは何なのか？",
+      "url": "https://gigazine.net/news/20261217-most-terrifying-virus-on-earth-hiv/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "「地球上で最も恐ろしいウイルス」について解説する記事で、URLからHIV(ヒト免疫不全ウイルス)が取り上げられているとみられます。HIVは免疫細胞を攻撃し、治療しなければエイズを発症させます。変異が速くワクチン開発が難しいことも脅威とされる理由です。一方、現在は抗ウイルス薬により、感染しても長期にコントロールできる時代になっています。",
+      "publishedAt": "Thu, 17 Dec 2026 20:00:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "6lnfmu",
+      "title": "バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "バッファローが外付けSSDを最大6割値下げしたと報じられています。半導体市場が過熱し部品価格の上昇が懸念される中での値下げであるため、「なぜ」という疑問が提示されています。在庫状況やNAND価格の動向、競争戦略などが背景にある可能性があります。消費者にとっては大容量SSDを安く購入できる好機となりそうです。",
+      "publishedAt": "Thu, 17 Dec 2026 19:03:13 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "wutn36",
+      "title": "『君の名は。』『天気の子』『すずめの戸締まり』の新海誠監督最新作は『窓』で2027年公開予定",
+      "url": "https://gigazine.net/news/20261217-makoto-shinkai-window-between-us/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "『君の名は。』『天気の子』『すずめの戸締まり』で知られる新海誠監督の最新作が『窓』というタイトルで、2027年に公開予定と発表されました。前作までの大ヒットにより、国内外のアニメファンから大きな期待が寄せられています。新海作品は映像美と現代的な物語で人気を集めてきました。内容の詳細は今後の続報が待たれます。",
+      "publishedAt": "Thu, 17 Dec 2026 19:01:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "csl9nv",
+      "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい　顧客システムに侵入試みた形跡も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "伊藤忠テクノソリューションズ(CTC)のクラウドサービスで認証情報が漏えいし、顧客システムへの侵入が試みられた形跡もあったと報じられています。認証情報が悪用されると、顧客企業のシステムへの不正アクセスにつながる恐れがあります。サービス利用企業はパスワード変更やログ確認などの対応が求められます。クラウド事業者を経由するサプライチェーン上のリスクを改めて示す事案です。",
+      "publishedAt": "Thu, 17 Dec 2026 18:48:23 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "fi69df",
+      "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "ソニー銀行で不正アクセスがあり、121人分の口座番号が漏えいしたと報じられています。氏名や住所も含まれており、フィッシング詐欺や不正な連絡に悪用される懸念があります。暗証番号などの流出有無は本文で確認が必要です。対象者は不審なメールや電話に注意し、銀行の案内に従って対応することが重要です。",
+      "publishedAt": "Thu, 17 Dec 2026 18:39:01 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "rx38lc",
+      "title": "2026年12月17日のヘッドラインニュース",
+      "url": "https://gigazine.net/news/20261217-headline/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "Gigazineによる2026年12月17日の主要ニュースをまとめたヘッドライン記事です。この日の注目トピックを一覧で確認できる形式と考えられます。個別の内容はタイトルからは分からないため、詳細は各記事で確認する必要があります。",
+      "publishedAt": "Thu, 17 Dec 2026 18:30:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "m5ugah",
+      "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+      "url": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "AIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場したという記事です。タイトルによれば、このエージェントは使い込むほど成長する点が特徴です。モバイルアプリ化により、PC以外の場所からもエージェントを操作しやすくなると考えられます。詳しい機能や対応環境は、記事本文での確認が必要です。",
+      "publishedAt": "Thu, 17 Dec 2026 18:27:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "at4aq1",
+      "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "PHPの「緊急」とされる脆弱性を受け、シャドバやコドモン、図書館、消防関連サイトなど、官民のサービスが一時停止に至ったという内容です。PHPは多くのWebサービスで使われているため、影響が広い範囲に及んだとみられます。利用者に身近なサービスが止まったことで、脆弱性対応の緊急性が改めて浮き彫りになりました。具体的な脆弱性の内容や復旧状況は、本文で確認する必要があります。",
+      "publishedAt": "Thu, 17 Dec 2026 18:23:31 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "ynkxgw",
+      "title": "意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル",
+      "url": "https://gigazine.net/news/20261217-jev-decision-model/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "意思決定モデル「Jev 1.16」が登場し、24カ月のサポートが約束された「LTSafe」モデルであると紹介されています。長期サポートを明示することで、継続的に使いたい組織や開発者が安心して採用しやすくなる点が特徴とみられます。ただしタイトルだけでは、モデルの具体的な用途や仕組みの詳細は読み取れません。",
+      "publishedAt": "Thu, 17 Dec 2026 17:35:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "a9qmkb",
+      "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
+      "url": "https://gigazine.net/news/20261217-google-gemini-titanium/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "Googleが、サイバー防御に特化したAI「Gemini Titanium」を発表しました。Chromeの基盤部分から、未知の脆弱性を140件発見したと伝えられています。AIによる脆弱性探索が実用的な成果を挙げた例であり、防御側の効率化に期待が集まります。一方で、同様の技術が攻撃側に使われるリスクも議論になりそうです。",
+      "publishedAt": "Thu, 17 Dec 2026 17:35:00 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.429Z"
+    },
+    {
+      "id": "rdluac",
+      "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
+      "url": "https://zenn.dev/mattn/articles/64c542ce84e5db",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "Fly.ioの無料プランを使い、分散型SNSプロトコルNostrのリレーを24時間365日稼働させる方法を紹介する技術記事です。低コスト、あるいは無料で個人がリレーを運用できる点が魅力です。小規模な環境でNostrに参加したい開発者にとって、参考になる実践例といえます。",
+      "publishedAt": "Thu, 17 Dec 2026 05:46:12 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    },
+    {
+      "id": "xlkjj7",
+      "title": "自作RDBで学ぶストレージ管理",
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "自作のRDB(リレーショナルデータベース)を通じて、ストレージ管理を学ぶ技術記事です。ページ管理やディスクへの読み書きなど、データベース内部の基本的な仕組みを実装しながら理解する内容とみられます。既存のDBを使うだけでは見えにくい動作原理を学べる点が価値です。",
+      "publishedAt": "Thu, 17 Dec 2026 05:18:08 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    },
+    {
+      "id": "4wbig9",
+      "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ　サポート中の全バージョンに影響",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "PHPにまた「緊急」の脆弱性が見つかり、17日夜に修正版が公開される予定だと報じられています。サポート中の全バージョンが影響を受けるため、対象は広範です。管理者は修正版の公開後、速やかに更新する必要があります。直前に別の緊急脆弱性が話題になっていたことから、現場の対応負担も大きくなりそうです。",
+      "publishedAt": "Thu, 17 Dec 2026 13:52:50 +0900",
+      "scrapedAt": "2026-12-18T01:19:24.787Z"
+    },
+    {
+      "id": "vxrykg",
+      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "HCP Terraformで発生したインシデントを受けて、事前にやっておいてよかったことと、やっておけばよかったことを振り返る記事です。クラウド型のインフラ管理サービスが止まった際の備えが主題とみられます。バックアップや代替手段、運用手順の整備など、障害対応の教訓が共有されていると考えられます。",
+      "publishedAt": "Thu, 17 Dec 2026 03:00:09 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    },
+    {
+      "id": "4v8u14",
+      "title": "GitHub の新機能 PR artifacts を色々試してみた",
+      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "GitHubの新機能「PR artifacts」を実際に試した体験記事です。プルリクエストに関連する成果物を扱える機能とみられ、レビューや確認作業の効率化が期待されます。実際の使用感や活用方法が紹介されていると考えられ、開発チームが導入を検討する際の参考になります。",
+      "publishedAt": "Thu, 17 Dec 2026 01:54:45 GMT",
+      "scrapedAt": "2026-12-18T01:19:24.422Z"
+    }
+  ],
+  "dailySummary": "今日は、AIが開発や研究、日常操作に深く入り込む動きと、セキュリティ事案の相次ぎが大きな柱となりました。AI関連では、デジタル庁のAI駆動開発ガイドブックやClaudeの音声入力機能、Hermes Mobile、Orcaなどエージェント系ツールの拡充が目立ちます。Googleのサイバー防御AI「Gemini Titanium」がChromeの基盤から140件の未知の脆弱性を発見したほか、研究者の約3分の2がAIで新たな問いに取り組めると答えるなど、成果も報じられました。一方で、AIが人間の自律性や集中力を損なうという懸念も示されています。セキュリティ面では、PHPの「緊急」脆弱性で官民のサービスが停止し、SBI系銀行アプリやソニー銀行、コナミ、伊藤忠テクノソリューションズで情報漏えいが報じられ、iPhoneのカメラ権限に関する脆弱性も見つかりました。このほか、新海誠監督の新作『窓』の発表、南極の海氷の記録的減少、Railwayの静的サイト無料化など、幅広い話題が並びました。",
+  "generatedAt": "2026-12-18T01:20:31.143Z"
+}

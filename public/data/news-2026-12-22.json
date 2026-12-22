@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "2mvd44",
+      "title": "「IQが30違うと会話が成り立たない」は本当か",
+      "url": "https://blog.tinect.jp/?p=91686",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "「IQが30違うと会話が成り立たない」という俗説を検証する内容と思われます。この説は知能差によるコミュニケーションの断絶を語る際によく引用されますが、実際には知識、関心、語彙、相手への配慮など他の要因も大きく影響します。背景には、IQという指標が一般にどう理解されているかや、能力差と対話の難しさの関係への関心があると考えられます。ただし、本文は確認できないため、詳細な結論はタイトルからの推測です。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "bdqyks",
+      "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整　共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "「Muse」同士をつなぐ新機能「Muse Network」が発表されたようです。家族や同僚と予定を調整でき、共有範囲を相手ごとに設定できる点が特徴とみられます。予定共有ではプライバシー管理が重要なため、細かな公開設定は利用のしやすさと安心感につながりそうです。個人用アシスタントが他者のアシスタントと連携する流れを示す動きとも言えます。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "l3u65k",
+      "title": "耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用",
+      "url": "https://blog.asial.co.jp/7249/",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "耐量子暗号(PQC)への移行について、企業が取るべき対応を期限、手順、費用の面から解説する記事のようです。将来の量子コンピュータが現在の公開鍵暗号を破る恐れがあり、先に通信を収集して後で解読する攻撃への警戒も背景にあります。企業は暗号資産の棚卸し、影響評価、優先順位付け、段階的な移行を進める必要があります。ただし、具体的な期限や費用額は本文未確認のためタイトルからの推測です。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "sbg72g",
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "JetBrainsが既存IDE製品群の後継として「JetBrains Focus」を発表したようです。基本無料で、すべてのプログラミング言語に対応し、AIエージェントを標準搭載する点が大きな特徴とされています。製品ごとに分かれていた開発環境を統合する可能性があり、開発者の使い方や競合IDE市場に影響を与えそうです。無料化とAI統合は、VS CodeやAI搭載エディタとの競争を意識した戦略とも考えられます。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "k3eyk",
+      "title": "仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/68521/",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "仕様を知る人がいない10年以上続くサービスを、AIを活用して作り直した事例を紹介する記事のようです。長年運用されたシステムでは、ドキュメント不足や担当者の入れ替わりで仕様が不明になる問題がよく起こります。AIはコード読解、仕様の復元、テスト作成、再実装の支援に使えた可能性があります。レガシー刷新に取り組む現場にとって参考になる実践例と考えられます。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "d2zve2",
+      "title": "「なぜ人生を5年も無駄にしたのか」―ChatGPT使い“20分で自作を模倣された”と語る開発者、生成AIコミュニティから相次ぐ中傷を受けゲーム業界を離れる意向 | Game*Spark - 国内・海外ゲーム情報サイト",
+      "url": "https://www.gamespark.jp/article/2026/12/21/176363.html",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "ChatGPTを使った人物に、自作ゲームをわずか20分で模倣されたと語る開発者が、生成AIコミュニティから中傷を受け、ゲーム業界を離れる意向を示したという話題です。数年かけた創作物が短時間で模倣されることへの衝撃と、AIコミュニティとの対立が背景にあります。創作者の権利、模倣の線引き、ネット上の誹謗中傷が問題になります。生成AI時代の創作環境やコミュニティの在り方を考えさせる出来事です。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "nxbcvs",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "Anthropicが「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表した告知と思われます。上位モデルのOpusと、速度やコストのバランスに優れるSonnetの両方が更新されたようです。性能、コーディング、エージェント機能、安全性などの改善が主な論点と考えられますが、詳細は本文未確認です。開発者や企業の利用モデル選定に影響する可能性があります。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "g34l8v",
+      "title": "Claude Code のスキルとエージェントを育てた 9 か月 ― レビューから自動開発まで - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261222",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "食べログの技術ブログによる、Claude Codeのスキルとエージェントを9か月間育ててきた経験の紹介のようです。コードレビューから自動開発まで活用範囲を広げた過程が語られているとみられます。AIに安定して仕事をさせるには、手順や知識をスキル化し、役割ごとのエージェントを整備することが重要になります。チームでAI開発を定着させる際の実践的な知見になりそうです。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "jry6ic",
+      "title": "「Snipping Tool」に文字入れ機能が追加、共有もより手軽に／Experimental/Beta/Release Previewチャネルでテスト展開中",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166361.html",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "Windowsの「Snipping Tool」に、スクリーンショットへ文字を入れる機能が追加されるようです。共有操作もより手軽になり、Experimental、Beta、Release Previewの各チャネルでテスト展開中です。注釈付き画像を素早く作れるため、手順説明や資料作成、チーム内連絡の効率向上が期待できます。正式版への展開時期は今後の検証結果次第です。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "24seeo",
+      "title": "Getting the most out of Opus 5.6 / claude.dev Blog",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "source": "はてなブックマーク テクノロジー",
+      "category": "IT",
+      "summary": "「Opus 5.6」を最大限に活用する方法を紹介するclaude.devのブログ記事とみられます。新モデルの特性に合わせたプロンプト設計、コンテキスト管理、ツール利用、コーディング作業での使い方などが扱われている可能性があります。モデル更新直後は性能を引き出すための運用知識が求められるため、開発者にとって実用的な内容と考えられます。ただし、具体的な推奨内容は本文未確認です。",
+      "publishedAt": "2026-12-22T03:11:45.329Z",
+      "scrapedAt": "2026-12-22T03:11:45.329Z"
+    },
+    {
+      "id": "776en7",
+      "title": "国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる",
+      "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "国産AIモデル「edama-petit-0.1」が無償公開されました。日本国内でフルスクラッチ開発されたモデルで、GGUF形式でも公開されているため、ローカル環境でも比較的手軽に試せるとみられます。海外製モデルへの依存が指摘される中、国内発の基盤モデルとして技術的な自立や研究コミュニティの活性化につながる可能性があります。ただし「0.1」という版数から、現時点では実験的な位置づけと考えられます。",
+      "publishedAt": "Tue, 22 Dec 2026 12:09:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "cto8cx",
+      "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
+      "url": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "Metaは、AIエージェント「Muse」同士が連携できる「Muse Network」と「Shared Spaces」を発表しました。複数のエージェントが情報や作業空間を共有し、協調してタスクをこなす仕組みとみられます。AIエージェントの相互運用は各社が注力する領域で、Metaも競争に本格参入する形です。ユーザーの作業効率向上が期待される一方、データ共有やプライバシー面の扱いが注目されます。",
+      "publishedAt": "Tue, 22 Dec 2026 12:04:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "eppxns",
+      "title": "パーティーや親戚の集まりで「親が子どもにちょっとだけお酒を味見させること」がもたらす悪影響とは？",
+      "url": "https://gigazine.net/news/20261222-letting-children-sip-alcohol-backfire/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "親戚の集まりなどで、親が子どもに少量のお酒を味見させる行為の悪影響を取り上げた記事です。タイトルからは、そうした早期の経験が将来の飲酒開始を早めたり、飲酒量や問題飲酒のリスクを高めたりする可能性が指摘されているとみられます。「少しなら問題ない」という考えが逆効果になりうるという趣旨でしょう。家庭での飲酒に関する教育や接し方を見直すきっかけになりそうです。",
+      "publishedAt": "Tue, 22 Dec 2026 12:03:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "ozjqor",
+      "title": "旅行にも、介護にも、防災にも。携帯ウォシュレットが約30年ぶりにフルモデルチェンジ",
+      "url": "https://www.gizmodo.jp/article/2612-toto-portable-washlet-new-model/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "TOTOの携帯ウォシュレットが約30年ぶりにフルモデルチェンジされました。旅行先だけでなく、介護や防災の場面でも使えることを打ち出しています。災害時のトイレ環境や介護時の衛生面への関心が高まる中、用途を広げた製品といえます。長年のロングセラーを刷新することで、携帯型衛生用品の需要拡大も期待されます。",
+      "publishedAt": "Tue, 22 Dec 2026 03:00:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "3uni8l",
+      "title": "Microsoftのサティア・ナデラCEOが「AI研究所がサイバーセキュリティ危機を引き起こし金儲けに利用している」と非難",
+      "url": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "MicrosoftのナデラCEOが、AI研究所がサイバーセキュリティ上の危機を引き起こし、それを利用して金儲けをしていると非難したと報じられています。AIの高度化で攻撃や脆弱性の発見が容易になる一方、防御策を有料で提供する構図を問題視した発言とみられます。AI企業間の責任や倫理をめぐる議論を呼びそうです。Microsoft自身もAI事業の当事者であるため、発言の波紋は大きいと考えられます。",
+      "publishedAt": "Tue, 22 Dec 2026 11:52:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "bf1cb1",
+      "title": "ソニー、タムロンの完全子会社化提案を撤回　タムロンが「検討終了」発表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "ソニーがタムロンに提案していた完全子会社化を撤回し、タムロンは提案の検討を終了すると発表しました。ソニーはカメラ事業でレンズ分野の強化を狙っていたとみられますが、条件や方針面で折り合わなかった可能性があります。タムロンは独立した交換レンズメーカーとして、ソニーEマウント向けなども手がけており、今後も独立路線が続く見通しです。業界再編の観点でも注目された案件でした。",
+      "publishedAt": "Tue, 22 Dec 2026 11:45:36 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "sfw8x5",
+      "title": "iPhone 18は背面ガラスパネルがうすーくなるかも。狙いはコストカットか",
+      "url": "https://www.gizmodo.jp/article/2612-iphone-18-thinner-back-glass-cost-cut/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "次期モデル「iPhone 18」では、背面ガラスパネルが薄くなる可能性があるとの情報です。狙いはコスト削減とみられ、部材費の抑制により採算性を高める意図が考えられます。一方で、薄型化が耐久性や割れやすさに影響しないかが気になる点です。あくまで噂段階であり、今後の続報で詳細が明らかになるでしょう。",
+      "publishedAt": "Tue, 22 Dec 2026 02:45:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "8m7h8i",
+      "title": "一度に1400人が楽しめる規格外の観覧車。2028年に完成予定",
+      "url": "https://www.gizmodo.jp/article/2612-unstudio-seoul-ring-ferris-wheel/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "一度に1400人が乗れる規格外の観覧車が、2028年の完成を目指して計画されています。UNStudioが関わる「Seoul Ring」とみられ、ソウルの新たな観光名所となることが期待されます。大規模な収容力は観光客誘致や都市のランドマーク創出に寄与しそうです。ただし実現には建設面や運営面の課題もあり、進捗が注目されます。",
+      "publishedAt": "Tue, 22 Dec 2026 02:35:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "9tk5i3",
+      "title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
+      "url": "https://gigazine.net/news/20261222-google-anticravity-mobile/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "GoogleのAIエージェントプラットフォーム「Antigravity」のスマホアプリが、AndroidとiOS向けに登場しました。外出先からでもエージェントの操作や進捗確認ができるようになると考えられます。開発やタスク自動化を場所を選ばず管理できる点が利点です。AIエージェントのモバイル対応は競合他社でも進んでおり、利用拡大を後押しするでしょう。",
+      "publishedAt": "Tue, 22 Dec 2026 11:31:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "c94ai4",
+      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "AmazonがAIアシスタント「Instinct」と買い物分野で提携し、決済はAmazonで行う仕組みになるとのことです。AIアシスタント経由の購買体験を取り込み、エージェント時代の商流を確保する狙いとみられます。ユーザーは会話の流れでスムーズに購入できる利便性が期待されます。AIを入り口とするEC競争が一層激しくなりそうです。",
+      "publishedAt": "Tue, 22 Dec 2026 11:14:07 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "72welw",
+      "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始",
+      "url": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "OpenAIが科学的発見の加速を目的としたモデル「GPT-Ada」を発表した。あわせて、研究者に最先端モデルを提供するプログラム「OpenAI Voyager」も始めたとされる。タイトルからは、仮説の立案、データ解析、実験設計などで研究者を支援する用途が想定される。研究開発のスピードが上がる可能性がある一方、詳細な性能や提供条件は記事で確認する必要がある。",
+      "publishedAt": "Tue, 22 Dec 2026 11:14:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "ofapsv",
+      "title": "他人の個人情報を調べられる「闇のサブスク」摘発される。住所、勤務先、収入まで公開されていた",
+      "url": "https://www.gizmodo.jp/article/dark-subscription-personal-data-leak/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "他人の住所、勤務先、収入などの個人情報を調べられる「闇のサブスク」が摘発されたと報じられている。有料の会員制で個人情報が閲覧できる状態だったとみられ、プライバシー侵害が深刻な問題となる。情報の流出元や入手経路が焦点になると考えられる。ストーカー被害や詐欺などの犯罪に悪用される恐れもあり、個人情報の管理体制の見直しが求められる。",
+      "publishedAt": "Tue, 22 Dec 2026 02:00:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "mnyq9i",
+      "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場",
+      "url": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "Anthropicが「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表したと伝えられている。タイトルによれば、他社の競合モデルを上回る性能をうたい、3D制作機能「Claude 3D Builds」も加わった。生成AIの性能競争がさらに激しくなり、コーディングやクリエイティブ分野での活用が広がる可能性がある。ただし性能比較は発表側の主張を含むため、第三者による検証も重要である。",
+      "publishedAt": "Tue, 22 Dec 2026 10:56:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "785y80",
+      "title": "三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "三菱UFJ銀行が、利用者にiOSを最新版へ更新するよう呼び掛けたと報じられている。背景には、広告を見ただけで不正プログラムに感染するおそれのある脆弱性があるとみられる。ネットバンキングを使う人は、認証情報や資産を狙われる危険がある。OSの更新は基本的な防御策であり、金融機関が注意喚起することで被害防止につながると考えられる。",
+      "publishedAt": "Tue, 22 Dec 2026 10:39:31 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "9mjbq8",
+      "title": "OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能",
+      "url": "https://gigazine.net/news/20261222-openai-gpt-6-2-cyber/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "OpenAIがサイバー攻撃対策向けのAI「GPT-6.2 Cyber」を発表した。ソースコードが非公開のコンパイル済みバイナリに対しても攻撃を試み、脆弱性を特定できるとされる。防御側が脆弱性を早期に発見する助けになる一方、悪用されれば攻撃の高度化にもつながり得る。提供対象やアクセス管理のあり方が重要な論点になるだろう。",
+      "publishedAt": "Tue, 22 Dec 2026 10:37:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "1f2opb",
+      "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "Metaが「Muse Network」を発表した。個人用AIエージェント同士が連携し、日程調整や共同作業を代行する仕組みとされる。利用者の手間を減らし、仕事や私生活の調整を効率化することが期待される。一方で、エージェント間でやり取りされる情報のプライバシーや安全性、誤作業への対処が課題になりそうだ。",
+      "publishedAt": "Tue, 22 Dec 2026 10:31:26 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "ylk5yt",
+      "title": "会社で使っていいAI、ダメなAI　漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004264/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "会社で使ってよい生成AIと使ってはいけないAIをテーマにした連載漫画で、「残り6日」と表記されている。新入社員が生成AIの扱いを誤って恥をかく展開を通じて、職場での注意点を学べる内容と推測される。機密情報の入力や未承認ツールの利用など、企業が警戒するリスクが背景にある。社内ルールの確認の大切さを示す教育的な記事といえる。",
+      "publishedAt": "Tue, 22 Dec 2026 10:08:29 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "4h9j5g",
+      "title": "延期とサービス停止を経て、ようやく始動　ドコモ・バイクシェア改め「NOLL」が新料金と新型車両を急いだワケ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004161/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "ドコモ・バイクシェアから名称を改めた「NOLL」が、新料金と新型車両を導入したと報じられている。延期やサービス停止を経ての始動で、記事ではその事情や急いだ理由が語られているようだ。シェアサイクルは都市の移動手段として定着しつつあり、競争も激しい。料金体系や車両の刷新が利用者の信頼回復と利用拡大につながるかが注目される。",
+      "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "jopn48",
+      "title": "毎日使いたくなる「ふとんクリーナー」。ペットボトルサイズなのに超強力",
+      "url": "https://www.gizmodo.jp/article/cado-foehn-cleaner-review/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "ペットボトルサイズの小型ふとんクリーナーを、GIZMODO Japanがレビューした記事である。小さいながら吸引力が強く、毎日気軽に使いたくなる点が評価されているようだ。収納しやすく取り回しも良いため、ダニやホコリ対策として日常的に使いやすいと考えられる。ブランドはcadoの製品とみられる。",
+      "publishedAt": "Tue, 22 Dec 2026 01:00:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "e0av82",
+      "title": "両目フルカラーで50g以下。AIメガネ、いよいよ「ふつうのメガネ」と見分けがつかなくなりそう",
+      "url": "https://www.gizmodo.jp/article/2612-ai-glasses-letinus-50g/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "両目フルカラー表示で50g以下というAIメガネが紹介されている。軽量化により、見た目も装着感も普通のメガネに近づいているようだ。AIメガネは重さやデザインが普及の壁だったため、この進歩は大きい。今後は日常利用が進む一方で、カメラや常時センシングに伴うプライバシー面の議論も重要になりそうだ。",
+      "publishedAt": "Tue, 22 Dec 2026 01:00:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "1ydcv5",
+      "title": "ついにMuse同士が繋がる。自作のミニアプリも共有できるように。これは革命かもしれない",
+      "url": "https://www.gizmodo.jp/article/2612-meta-muse-network/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "MetaのAI「Muse」同士が連携できるようになり、ユーザーが自作したミニアプリも共有可能になったと伝える記事です。これまで個別に使われていたAI環境がつながることで、協働作業やアプリの流通が進むと期待されます。タイトルは「革命かもしれない」と評価しており、AIの活用がより社会的・共有的な方向へ広がる可能性を示唆しています。詳細な仕様は記事のタイトルからは分からないため、推測を含みます。",
+      "publishedAt": "Tue, 22 Dec 2026 00:50:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "yc1ip7",
+      "title": "ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能",
+      "url": "https://gigazine.net/news/20261222-styledocx/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "ChatGPTやClaudeで作った資料はデザインがばらつきやすいですが、「StyleDocx」はそれを手軽に統一できるツールとして紹介されています。117種類のデザインパーツと豊富なテーマを備え、HTMLやCSSの知識がなくても編集できるとのことです。生成AIの出力を実務の資料として整える手間を減らし、非エンジニアの作業効率向上に役立つと考えられます。",
+      "publishedAt": "Tue, 22 Dec 2026 09:00:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "qbm7zs",
+      "title": "人を雇う代わりに“知能”を買う時代へ　AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000003975/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "AIの普及により、人を雇う代わりに「知能」をサービスとして購入する時代が近づいているという論考です。専門家のノウハウが商品化されることで、企業は必要な知見を柔軟に調達できるようになります。人手不足や専門人材の不足に悩む日本企業にとっては追い風になるかが論点です。一方で、自社の強みやノウハウの扱い方も問われそうです。",
+      "publishedAt": "Tue, 22 Dec 2026 09:00:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "gbyqu",
+      "title": "ThinkPad赤ポチの生みの親が語る、AIに任せきりで失うのは「学び方そのもの」",
+      "url": "https://www.gizmodo.jp/article/thinkpad-trackpoint-ted-selker-ai-learning-techgala2026/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "ThinkPadのトラックポイント(赤ポチ)の生みの親であるテッド・セルカー氏が、AIに任せきりにすると「学び方そのもの」を失うと警鐘を鳴らしたという内容です。AIは便利である反面、自ら考え試行錯誤する過程を省くと学習能力が衰える懸念があります。教育や職場でAIをどう使うかを考えるうえで示唆的な指摘といえます。",
+      "publishedAt": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "bflcbt",
+      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "OpenAIが、最先端のAIモデルを企業や研究機関に先行提供する新プログラム「Voyager」を始めたという報道です。第1弾として「GPT-Ada」が提供されます。一般公開前に専門的な組織へ提供することで、実用的な検証や研究への応用を進める狙いがあると考えられます。高度なAIの活用が研究・産業分野で先行して進む可能性があります。",
+      "publishedAt": "Tue, 22 Dec 2026 08:50:14 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "s9y6dm",
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "OpenAIが新しいAIモデル「GPT-Ada」を発表しました。用途として半導体設計、宇宙物理学、3Dゲーム開発など幅広い専門分野が挙げられています。高度な推論力や専門知識を要する領域での活用が想定されているようです。研究開発や設計業務の効率化につながる一方、詳細な性能や提供条件は今後の確認が必要です。",
+      "publishedAt": "Tue, 22 Dec 2026 08:48:55 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "aduu3z",
+      "title": "iPhone Duoに顔認証ロック解除がやってきた。けど、Touch IDでいいかも",
+      "url": "https://www.gizmodo.jp/article/2612-iphone-duo-face-unlock-review/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "「iPhone Duo」に顔認証でのロック解除機能が加わったというレビュー記事です。ただし、使い勝手の面ではTouch IDのほうが良いかもしれないと評価しています。デバイスの形状や使い方によっては、顔認証が必ずしも最適ではない可能性を示しています。生体認証の選択肢が増えることは利点ですが、実用面での比較が重要になりそうです。",
+      "publishedAt": "Mon, 21 Dec 2026 23:30:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "5c24up",
+      "title": "米民主党議員「AIデータセンター税」法案を提出。約71兆円の税収、その使い道は？",
+      "url": "https://www.gizmodo.jp/article/2612-us-ai-data-center-tax/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "米民主党議員が「AIデータセンター税」法案を提出しました。税収は約71兆円と試算されており、その使い道が注目されています。AIの急拡大に伴う電力消費や環境負荷、地域への影響を踏まえ、事業者に負担を求める狙いがあると考えられます。成立するかは不透明ですが、AI産業の公共的コストをめぐる議論を促す動きです。",
+      "publishedAt": "Mon, 21 Dec 2026 23:15:00 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.830Z"
+    },
+    {
+      "id": "ryap3w",
+      "title": "みんなはどんな保険に加入しているのか？株・証券・仮想通貨への関心はあるのか？GIGAZINE読者に聞いてみた",
+      "url": "https://gigazine.net/news/20261222-gigazine-user-insurance/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "GIGAZINE読者を対象に、加入している保険の種類や、株・証券・仮想通貨への関心を尋ねたアンケート結果の記事です。読者層の資産形成やリスク対策への意識を知る手がかりになります。テック系の関心が強い読者が、従来型の保険と新しい投資対象にどう向き合っているかが見どころです。具体的な数値はタイトルからは分かりません。",
+      "publishedAt": "Tue, 22 Dec 2026 08:00:00 +0900",
+      "scrapedAt": "2026-12-22T03:11:44.993Z"
+    },
+    {
+      "id": "epq1dk",
+      "title": "ファンケルのECサイトにまた不正アクセス　67万人の個人情報閲覧される",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
+      "source": "ITmedia NEWS",
+      "category": "IT",
+      "summary": "ファンケルのECサイトで再び不正アクセスが発生し、約67万人の個人情報が閲覧された可能性があると報じられています。「また」とあるため、過去にも同様の問題があったことがうかがえます。顧客にはフィッシングや不正利用への警戒が必要です。企業にはセキュリティ対策の抜本的な見直しと、再発防止の説明が求められます。",
+      "publishedAt": "Tue, 22 Dec 2026 07:51:03 +0900",
+      "scrapedAt": "2026-12-22T03:11:45.852Z"
+    },
+    {
+      "id": "ij9v30",
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "source": "Publickey",
+      "category": "プログラミング",
+      "summary": "JetBrainsが、既存のIDE製品群の後継にあたる「JetBrains Focus」を発表しました。タイトルによると、基本無料で提供され、すべてのプログラミング言語に対応し、AIエージェントが標準搭載されます。言語ごとにIDEが分かれていた従来の体制を統合する大きな方針転換とみられます。開発環境の選び方や、AI支援開発ツールをめぐる競争に影響を与える可能性があります。詳細な料金体系や既存製品の扱いは、元記事で確認する必要があります。",
+      "publishedAt": "2026-12-21T15:05:17.000Z",
+      "scrapedAt": "2026-12-22T03:11:45.178Z"
+    },
+    {
+      "id": "it7r2t",
+      "title": "止まらないプログレスバーの作り方",
+      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "「止まらないプログレスバー」の作り方をテーマにしたZennの技術記事です。タイトルからは、処理の進捗が不明でも、ユーザーに停滞していると感じさせない表示方法を扱っていると推測できます。待ち時間のUXを改善する工夫や、アニメーションの実装手法が中心かもしれません。フロントエンド開発で体感品質を高めるヒントになりそうです。",
+      "publishedAt": "Mon, 21 Dec 2026 15:00:07 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.256Z"
+    },
+    {
+      "id": "j9c2tf",
+      "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
+      "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫を紹介する記事です。Nostrは分散型のSNSプロトコルで、複数のリレーサーバーからイベントを取得する仕組みです。そのため、通信の並列化、キャッシュ、描画の最適化などが速度改善の論点になると考えられます。分散型SNSクライアントを開発する人にとって、実践的な参考になりそうです。",
+      "publishedAt": "Mon, 21 Dec 2026 14:45:03 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.256Z"
+    },
+    {
+      "id": "qsk8s8",
+      "title": "Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --",
+      "url": "https://zenn.dev/rikitoro/articles/2b9c75102b4ca9",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "定理証明系・プログラミング言語のLeanで、vcgenを使って手続き的プログラムを検証する記事です。題材はBoyer-Mooreの多数決アルゴリズムで、配列から過半数の要素を線形時間で見つける有名な手法です。命令型のコードに対する検証条件の生成と証明の流れを、具体例で示していると推測できます。形式検証に関心のある人や、Leanの実用的な使い方を知りたい人に向いた内容です。",
+      "publishedAt": "Mon, 21 Dec 2026 13:09:44 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.256Z"
+    },
+    {
+      "id": "qd0n0d",
+      "title": "2026年のLLM系論文私的5選",
+      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "2026年に発表されたLLM関連の論文から、筆者が個人的に選んだ5本を紹介する記事です。タイトルから、推論能力、エージェント、効率化、評価手法などの最新動向が取り上げられていると推測できます。選定は私的なものなので、筆者の関心や視点が反映されているでしょう。研究の流れを短時間でつかみたい読者に役立ちそうです。",
+      "publishedAt": "Mon, 21 Dec 2026 12:30:05 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.256Z"
+    },
+    {
+      "id": "nhp2zk",
+      "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
+      "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "現役ゲームプログラマーの視点から、評価されるポートフォリオと評価されにくいポートフォリオを比較する就職・転職向けの記事です。タイトルからは、完成度、技術的な工夫、説明のわかりやすさ、制作過程の見せ方などが論点になると考えられます。ゲーム業界を目指す学生や未経験者にとって、作品づくりの指針になりそうです。採用側が実際にどこを見ているかを知る手がかりにもなります。",
+      "publishedAt": "Mon, 21 Dec 2026 09:18:55 GMT",
+      "scrapedAt": "2026-12-22T03:11:45.256Z"
+    }
+  ],
+  "dailySummary": "今日はAI関連のニュースが中心で、特にエージェントとモデル競争の動きが目立ちました。Metaは「Muse Network」で個人用AIエージェント同士の連携を発表し、AnthropicはClaude Opus 5.6/Sonnet 5.6、OpenAIは科学研究向けの「GPT-Ada」やサイバー対策向けの「GPT-6.2 Cyber」を公開しています。JetBrainsの無料IDE「Focus」やGoogle Antigravityのモバイルアプリ、Amazonの買い物提携など、開発や購買の場面にAIエージェントが組み込まれる流れも進んでいます。一方で、生成AIをめぐる創作物の模倣や中傷、ナデラCEOによるAI研究所への批判、AIデータセンター税法案、「AIに任せきりでは学び方を失う」という警鐘など、リスクや責任を問う声も多く見られました。そのほか、ファンケルの不正アクセスや個人情報を売る「闇のサブスク」の摘発、iOS更新の呼び掛けといったセキュリティ関連の話題や、ソニーによるタムロン買収提案の撤回、携帯ウォシュレットの刷新なども取り上げられています。",
+  "generatedAt": "2026-12-22T03:12:59.026Z"
+}

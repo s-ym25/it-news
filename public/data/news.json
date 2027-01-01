@@ -1,407 +1,397 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
-      "id": "b4z8zx",
-      "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
-      "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
+      "id": "vsdwdf",
+      "title": "「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono",
+      "url": "https://note.com/viz2k/n/naa78d24ee1a5",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "Macを使い続けると動作が重くなる不具合について、外観モードを「自動」にしていることが原因の一つになりうると報じる記事です。タイトルによれば、20日間で見えないウィンドウが4104個も蓄積していた例があり、ライトとダークの切り替え時に不要なウィンドウが残り続けてメモリなどを圧迫している可能性があります。対処としては外観モードを固定するか、再起動で解消を図るといった方法が考えられます。長期間再起動しないユーザーには注意が必要な話題です。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "「手を動かすこと」自体に価値があった時代が終わったという主張のエッセイです。生成AIがコードや作業の大部分を担えるようになり、作業量や手作業の熟練そのものは差別化要因になりにくくなったという問題意識が読み取れます。今後は課題設定、設計、判断、成果への責任といった上流の能力が重視されると考えられます。ただし本文は未確認で、タイトルからの推測です。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "1nthbt",
-      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-      "url": "https://gigazine.net/news/20261230-open-notebook/",
+      "id": "bpzuc8",
+      "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+      "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "Google の NotebookLM のようなノート環境を、好きなAIモデルを使ってローカルに構築できるオープンソースツール「Open Notebook」を紹介する記事です。無料で使えるため、機密性の高い資料を外部に送りたくない場合や、モデルを自由に選びたい場合に向いています。資料を取り込んで要約や質問応答ができる点が特徴と推測されます。クラウドサービスへの依存を減らす選択肢として注目されそうです。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "「GPT-6.3 Astra」という新しいAIモデルが非常に高性能で、将棋AI界に大きな影響を与えかねないという内容のようです。やねうら王は将棋AIの開発者が運営するサイトで、汎用AIが専用エンジンに迫る、あるいは上回る可能性が論点かもしれません。そうなると開発の意義や大会のあり方、評価方法にも見直しが迫られそうです。詳細は本文未確認のため、推測を含みます。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "m0uvkp",
-      "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "id": "n3brpy",
+      "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
+      "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "米国政府(USG)が、ポスト量子暗号(PQC)に関する追加の共同声明を NSA のサイトで発表したという内容です。量子コンピュータが現在の公開鍵暗号を破る可能性に備え、耐量子暗号への移行を促す趣旨と考えられます。政府機関や重要インフラ、関連企業は移行計画の策定を急ぐ必要が出てきます。「今のうちに収集して後で解読する」型の攻撃への警戒も背景にあるでしょう。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "2027年からエンジニアが不要になるという前提で、ビジネスサイドへ移る方法を解説する記事です。AIによる開発自動化が進むという見方が背景にあります。ただしタイトルは強い断定で、注目を集める意図もありそうです。実際には要件定義や品質保証、運用など人間の役割は残るとの反論も想定され、キャリア選択は冷静な検討が必要です。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "y1hwpw",
-      "title": "開発をAIに任せるための「コードレビュー」の再設計と変遷 | CyberAgent Developers Blog",
-      "url": "https://developers.cyberagent.co.jp/blog/archives/68357/",
+      "id": "dt95l1",
+      "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
+      "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "AIに開発を任せる時代に合わせて、コードレビューの進め方をどう再設計したかを紹介するサイバーエージェントの開発者ブログ記事です。AIがコードを大量に生成するようになると、人間によるレビューが負担や品質確保の面でボトルネックになりがちです。そのため役割分担や自動化、レビュー観点の見直しが進んできた経緯が語られていると推測されます。AI活用開発を行うチームにとって実践的な参考になりそうです。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "AIが書いた文章に特有の不自然さ、いわゆる「AI臭」を取り除くためのスキルや手法をまとめたGistです。定型的な言い回しや過度な整理、冗長な表現を減らし、自然な文体に整える指示や手順を扱っている可能性があります。AI生成文の利用が広がる中で、読み手に違和感を与えない編集技術の需要が高まっていることを示します。内容は推測を含みます。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "os9xkx",
-      "title": "アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの録画が捜査に貢献",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168158.html",
+      "id": "pf825m",
+      "title": "Claudeやめた - まいの雑記帳",
+      "url": "https://mq1.dev/entry/P3T88MOdMBMY",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "Amazonの防犯カメラ「Ring」が盗難に遭ったものの、クラウドに保存された録画が捜査に役立ったという報道です。本体を持ち去られても映像が外部に残るため、証拠が失われにくいというクラウド録画の利点を示す事例です。防犯機器そのものを狙われるケースへの備えとして、クラウド保存の重要性が改めて分かります。一方で、映像の扱いやプライバシーをめぐる議論にもつながる話題です。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "筆者がAIアシスタントのClaudeの利用をやめた理由や経緯を綴った個人ブログ記事と思われます。料金、制限、品質の変化、他サービスとの比較、使い勝手などが理由になっている可能性があります。生成AIサービスは乗り換えが容易なため、利用者の体験が選択に直結する状況がうかがえます。詳しい理由は本文未確認です。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "1kk1sf",
-      "title": "プログラマ廃業へのカウントダウン",
-      "url": "https://anond.hatelabo.jp/20261230233652",
+      "id": "m08pl7",
+      "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/31/6200.html",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "匿名ダイアリーに投稿された、AIの進化によってプログラマという職業が終わりに近づいているのではないかという意見記事と考えられます。コード生成AIの普及で、実装作業の価値や求められるスキルが変わりつつある不安や見通しが述べられているようです。実際には職業が消えるというより、設計や要件定義、レビューなどへ役割が移るという反論も多く出そうです。業界の将来やキャリアを考えるきっかけとなる議論です。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "米NSAなど5機関が、AIの進展で弱体化したとみられる現行暗号を名指しし、耐量子暗号への移行時期を3〜8年前倒しすると公表したという報道です。これまで数年の猶予があった方式も、直ちに非推奨となる扱いが含まれるようです。政府機関や企業は、暗号資産の棚卸しや移行計画の加速を迫られます。特に長期保存データは、盗取後に解読される危険への対策が重要になります。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "zaiplm",
-      "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
+      "id": "td708",
+      "title": "AI 2027",
+      "url": "https://ai-2027.com/ja",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "駅に着くたびにAIが反応するという、MuseとHermes Agentを常駐させた日常の使い方を紹介するPC Watchの連載記事です。AIを必要なときだけ呼び出すのではなく、生活の中で常に動かしておく活用法が語られていると見られます。位置や移動などの状況に応じて、AIが自動で情報提供や支援を行う未来的な使い方です。個人向けAIエージェントの実用例として興味深い内容です。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "「AI 2027」は、今後数年で高度なAIがどのように発展し、社会や安全保障に影響するかをシナリオ形式で描いたウェブサイトの日本語版です。AIが研究開発を自動化し、急速に能力を高める可能性や、国際競争、アライメントの課題などを論じているとされます。予測の一つにすぎませんが、AIガバナンスの議論に影響を与えています。読む際は前提や不確実性に注意が必要です。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "i9a5ce",
-      "title": "私の AGENTS.md を紹介します - Qiita",
-      "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
+      "id": "erda75",
+      "title": "GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation",
+      "url": "https://github.com/OWASP/CVE-Lite-CLI",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "Qiitaで、筆者が自分用に使っているAIエージェント向け設定ファイル「AGENTS.md」を紹介する記事です。AGENTS.mdはコーディングエージェントにプロジェクトの規約や作業手順、注意点を伝えるための文書です。具体的な書き方の例が示されているため、自分の環境に合わせた設定の参考になります。AIに安定して望む成果物を出させる運用ノウハウとして役立ちそうです。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "OWASPのcve-lite-cliは、JavaScript、TypeScript、Pythonの依存関係の脆弱性を素早く調べる開発者向けスキャナです。ロックファイルやrequirementsをローカルで解析し、OSVのデータと照合します。直接依存と間接依存の区別、--fixによる修正支援、SBOM生成にも対応します。サプライチェーン攻撃への警戒が高まる中、手軽に導入できる脆弱性管理ツールとして有用です。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "y5p1an",
-      "title": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出 | NHKニュース",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99599",
+      "id": "uty0db",
+      "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+      "url": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "NHKが、GoogleのAI「Gemini」に関するコードがサイバー攻撃により外部へ流出したと報じています。流出した範囲や影響の詳細は不明ですが、生成AIの開発資産が狙われたことは重大な問題です。ソースコードが漏れると、脆弱性の悪用や模倣、さらなる攻撃につながる懸念があります。AI企業のセキュリティ体制や情報管理への注目が高まりそうです。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "Aurora Siliconは、Apple SiliconのM1〜M6搭載Macで、LinuxやWindowsを動かすことを目指すオープンソースプラットフォームと紹介されています。Appleは独自設計のチップや起動仕組みを採用しているため、他OS対応にはドライバ整備などの技術的課題があります。実現すれば、Macの高性能・省電力なハードを開発や検証用途で活用しやすくなります。対応範囲や安定性は詳細確認が必要です。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "rjpk6c",
-      "title": "実家に帰ったら、ゲームをしない親なのになぜかPS5がある…？ 事情を聞いたらまさかのAmazon誤配送で「そんな事ある！？オブザイヤー」",
-      "url": "https://togetter.com/li/2792412",
+      "id": "atpvy",
+      "title": "GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement",
+      "url": "https://github.com/poteto/brainmaxxing",
       "source": "はてなブックマーク テクノロジー",
       "category": "IT",
-      "summary": "実家に帰ると、ゲームをしない親の家になぜかPS5があり、事情を聞くとAmazonの誤配送だったという出来事をまとめたTogetterの話題です。「そんな事ある!?オブザイヤー」と言われるほど意外な出来事として注目されています。誤配送された高額商品の扱いは、本来、配送元への連絡や返送などの対応が必要になります。ネット通販の利用が広がる中で、身近に起こりうるトラブルの一例といえます。",
-      "publishedAt": "2026-12-31T02:22:23.176Z",
-      "scrapedAt": "2026-12-31T02:22:23.176Z"
+      "summary": "brainmaxxingは、AIエージェントに「永続的な記憶」とスキル改善を与えることを、非常にシンプルな仕組みで目指すGitHubプロジェクトです。過去の作業内容や学んだ知見を保存し、次回以降に再利用する用途が想定されます。コーディングエージェントが毎回文脈を失う問題への軽量な対処法として関心を集めそうです。具体的な実装は未確認で、推測を含みます。",
+      "publishedAt": "2027-01-01T02:34:17.445Z",
+      "scrapedAt": "2027-01-01T02:34:17.445Z"
     },
     {
-      "id": "tj8g9o",
-      "title": "タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由",
-      "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+      "id": "k75qs4",
+      "title": "万が一の災害に備えて水と食料、そして「Wi-Fiも備蓄」しておこう",
+      "url": "https://www.gizmodo.jp/article/bosaiyo-mobile-wifi-ans117/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "地震や台風などの災害時には、水や食料に加えて通信手段の確保も重要になります。モバイルWi-Fiを備蓄しておけば、停電や回線障害が起きても情報収集や家族との連絡がしやすくなります。防災用品にWi-Fiルーターを加える発想を紹介する記事だと考えられます。ただし、タイトルからの推測であり、具体的な製品や条件は記事本文で確認が必要です。",
+      "publishedAt": "Fri, 01 Jan 2027 01:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "71wt0w",
+      "title": "2026年発売のプレイすべきゲーム10選",
+      "url": "https://gigazine.net/news/20270101-top-ten-games-2026/",
       "source": "Gigazine",
       "category": "IT",
-      "summary": "AlphaFoldなどのAIにタンパク質構造予測で先を越された研究者が、数学者に向けて「AIの進展に抗っても意味がない」と語ったという内容です。長年の難問がAIで解かれた経験から、数学のような純粋な知的分野にも同様の変化が及ぶ可能性が示唆されています。研究者は抵抗するより、AIを活用して新しい役割を見出す姿勢が重要だと考えているようです。タイトルからの推測であり、詳細は記事で確認が必要です。",
-      "publishedAt": "Thu, 31 Dec 2026 11:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
+      "summary": "2026年に発売されるゲームの中から、特にプレイすべき10本を選んだ紹介記事だと思われます。新年に合わせて、今年注目のタイトルを振り返り、期待作を知るきっかけになる内容でしょう。ジャンルや機種は幅広く含まれる可能性があります。詳細な選定理由は本文を確認する必要があります。",
+      "publishedAt": "Fri, 01 Jan 2027 09:00:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
     },
     {
-      "id": "1vlylg",
-      "title": "史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ",
-      "url": "https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/",
+      "id": "p3idgo",
+      "title": "もっちり暖かい。デザイン・履き心地、両方グッドなGU×エンジニアド ガーメンツのフリースパンツ",
+      "url": "https://www.gizmodo.jp/article/gu-engineered-garments-fleece-pants/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "ユニクロの競合として知られるGUと、ブランド「エンジニアド ガーメンツ」のコラボによるフリースパンツを紹介する記事です。もっちりとした生地で暖かく、デザイン性と履き心地を両立している点が評価されているようです。冬の普段着として使いやすい商品だと考えられます。価格や入手しやすさもコラボ商品の魅力かもしれません。",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "itzk0s",
+      "title": "なぜ薬は苦いのか？",
+      "url": "https://gigazine.net/news/20270101-why-medicine-bitter/",
       "source": "Gigazine",
       "category": "IT",
-      "summary": "GIGAZINEが2026年に公開した記事のうち、Amazonで売上トップ100に入った書籍関連記事のランキングをまとめたものです。「史上最高の小説100選」、「宇宙戦艦ヤマト」制作陣へのインタビュー、「投資の神様」の必読書といった記事が上位に挙がっています。読者の関心が小説、アニメ、投資など幅広いジャンルにあることがうかがえます。年末恒例の振り返り企画といえます。",
-      "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
+      "summary": "薬が苦く感じられる理由を、味覚の仕組みや成分の性質から解説する記事だと推測されます。苦味は本来、毒を避けるための感覚とされ、多くの薬の成分が苦味受容体を刺激する可能性があります。こうした理由を知ることは、飲みやすい薬や子ども向け製剤の開発を考える背景にもなります。詳細は本文の確認が必要です。",
+      "publishedAt": "Fri, 01 Jan 2027 08:00:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
     },
     {
-      "id": "xt553y",
-      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "id": "qoxg36",
+      "title": "今、大分が宇宙でアツい。宇宙港を目指す熱気と課題",
+      "url": "https://www.gizmodo.jp/article/oita-spaceport-dream-chaser/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "大分県が宇宙港を目指して盛り上がっている状況と、その課題を取り上げた記事です。URLにはDream Chaserとあり、宇宙船の着陸拠点としての構想が関係していると考えられます。地域振興や産業誘致への期待が高まる一方で、設備、安全性、資金、運用体制などの課題もあるとみられます。",
+      "publishedAt": "Thu, 31 Dec 2026 23:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "xmqb0j",
+      "title": "Snapchatが未成年の安全を巡る訴訟で和解に合意、最大800億円を支払いへ",
+      "url": "https://gigazine.net/news/20270101-snapchat-to-pay-in-social-media-settlement/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "Snapchatが未成年者の安全をめぐる訴訟で和解に合意し、最大800億円を支払うと報じられています。SNSが若年層に与える影響への批判や規制強化の流れを背景にした動きです。他のSNS企業にも同様の責任追及が広がる可能性があります。今後は安全対策や年齢確認の強化が求められるでしょう。",
+      "publishedAt": "Fri, 01 Jan 2027 06:00:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "si8f2y",
+      "title": "あけましておめでとうございます、今年もGIGAZINEをよろしくです",
+      "url": "https://gigazine.net/news/20270101-akeome-kotoyoro/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "GIGAZINEによる新年のあいさつ記事です。読者に向けて新年を祝い、今年も変わらぬ愛顧をお願いする内容だと考えられます。年始の恒例投稿として、今年の運営姿勢への意気込みが語られている可能性もあります。",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "grr87r",
+      "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+      "url": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "Apple SiliconのM1からM6上でLinuxやWindowsを動かすためのオープンソースプラットフォーム「Aurora Silicon」を紹介する記事です。Macのハードウェアで他OSを利用したい開発者やユーザーにとって関心が高い話題です。対応範囲が広ければ、Macの活用方法が増える可能性があります。ただし、性能や安定性、対応機能は本文で確認する必要があります。",
+      "publishedAt": "Thu, 31 Dec 2026 23:00:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "dkoxwy",
+      "title": "『Dune』のサンドワームが現実に？ 土を掘りながら地盤を「理解」する自律型プローブ",
+      "url": "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "SF作品『Dune』のサンドワームを連想させる、土を掘り進みながら地盤を「理解」する自律型プローブの紹介です。地中の状態を自動で調べられれば、建設、災害対策、資源調査、農業などで役立つ可能性があります。人が入りにくい場所での調査にも期待できます。実用化の段階は本文確認が必要です。",
+      "publishedAt": "Thu, 31 Dec 2026 14:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "qmppti",
+      "title": "AIが代わりに電話対応してくれる。Pixelの通話スクリーニング機能がすごい",
+      "url": "https://www.gizmodo.jp/article/googke-pixel-phone-call-screeening-mnl/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "Pixelの通話スクリーニング機能は、AIが代わりに電話へ応答し、相手の用件を確認してくれるものと考えられます。迷惑電話や営業電話への対応負担を減らし、重要な着信だけに集中しやすくなるのが利点でしょう。スマートフォンにおける実用的なAI活用例として注目されます。利用できる地域や言語の条件は確認が必要です。",
+      "publishedAt": "Thu, 31 Dec 2026 13:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "ml7d8w",
+      "title": "タイトーのアーケードゲームやガラケー向けゲームを3個まとめてNintendo Switchに移植した「レインボー★パラソルコレクション」プレイレビュー",
+      "url": "https://gigazine.net/news/20261231-rainbow-parasol/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "タイトーのアーケードゲームやガラケー向けゲームなど3作品をまとめてNintendo Switchに移植した「レインボー★パラソルコレクション」のプレイレビュー記事です。懐かしい作品を現行機で遊べる点が魅力とみられ、ゲームの内容や操作感、収録作品ごとの違いが紹介されていると考えられます。レトロゲームの復刻需要の高さを示す一例でもあります。",
+      "publishedAt": "Thu, 31 Dec 2026 21:30:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "attph3",
+      "title": "NASA、地球そのものを使って2027年へのカウントダウンを始める",
+      "url": "https://www.gizmodo.jp/article/nasa-earth-countdown-2027/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "NASAが地球そのものを使って2027年へのカウントダウンを行うという内容の記事です。具体的な手法はタイトルからは分かりませんが、地球観測のデータや映像を活用した演出的な取り組みと推測されます。宇宙機関が新年を科学や技術の発信の機会にしていることがうかがえます。",
+      "publishedAt": "Thu, 31 Dec 2026 12:30:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "hksxtf",
+      "title": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
+      "url": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "筆者が2026年のベストバイとして、ChatGPTへの課金を挙げる記事です。AIを日常や仕事に取り入れたことで、これまでの経験や取り組みが生きてくる期待を感じているようです。生成AIの有料プランが個人にとって価値ある投資になり得るという実感が語られていると考えられます。",
+      "publishedAt": "Thu, 31 Dec 2026 12:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "jr22rt",
+      "title": "2026年を最初からやり直しても、この指輪は絶対買います：Pebble Index 01",
+      "url": "https://www.gizmodo.jp/article/2612-pebble-index-review/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "「2026年を最初からやり直しても買う」と断言するほど、Pebble Index 01という指輪型デバイスを高く評価したレビュー記事です。小型のウェアラブル機器としての使い勝手や独自性が評価されているとみられます。スマートウォッチとは異なる新しい形のデバイスとして注目される可能性があります。",
+      "publishedAt": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "z71pib",
+      "title": "GIGAZINEのX/旧Twitter・YouTube動画・全記事トップ10ランキング2026年バージョン",
+      "url": "https://gigazine.net/news/20261231-all-access-ranking/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "GIGAZINEの2026年版アクセスランキングで、X(旧Twitter)、YouTube動画、全記事それぞれのトップ10をまとめた記事です。1年間に読者の関心を集めた話題を振り返る内容です。ネット上のトレンドや注目されたニュースの傾向を把握する手がかりになります。",
+      "publishedAt": "Thu, 31 Dec 2026 19:58:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "t321t5",
+      "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+      "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "AIエージェントの記憶基盤の設計と実装を扱う、Agent Architectureシリーズ全4回の第2回です。エージェントが過去のやり取りや知識を保持し活用するための仕組みが解説されていると考えられます。長期的に文脈を維持し、継続的に性能を高めるうえで重要な技術分野です。",
+      "publishedAt": "Thu, 31 Dec 2026 10:02:05 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
+    },
+    {
+      "id": "ggisp7",
+      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
+      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "自己改善型AIエージェントの設計思想と全体像を紹介する、Agent Architectureシリーズの第1回です。エージェントが自らの動作を振り返り改善していくための基本的な考え方や構成が示されているとみられます。続く記事の前提となる導入編として位置づけられます。",
+      "publishedAt": "Thu, 31 Dec 2026 10:01:53 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
+    },
+    {
+      "id": "gruc2s",
+      "title": "サブスクにしては高すぎる。でも月110ドルのClaudeは今年のベストバイだと言い張りたい",
+      "url": "https://www.gizmodo.jp/article/claude-max-best-buy-2026/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "月額110ドルのClaude(上位プラン)を、高額だと認めつつも今年のベストバイだと主張する記事です。サブスクとしては高価でも、仕事や創作の生産性向上で元が取れるという考え方が示されていると思われます。AIサービスの高価格帯プランが個人利用にも広がっていることを示しています。",
+      "publishedAt": "Thu, 31 Dec 2026 10:00:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "bajg3",
+      "title": "AirPods3ユーザーは確認を。AirdPods Pro 3ファームウェアの数字桁を激しく間違え、大惨事",
+      "url": "https://www.gizmodo.jp/article/2612-airpods-pro-3-firmware-bug-storage/",
+      "source": "GIZMODO Japan",
+      "category": "ガジェット",
+      "summary": "AirPods Pro 3のファームウェアで数字の桁を大きく間違える不具合が起き、混乱が生じたという記事です。タイトルには保存容量に関する言及もあり、表示やアップデートに影響が出た可能性があります。AirPods 3ユーザーにも確認を促しており、利用者は公式情報や自分の機器の状態をチェックする必要があります。",
+      "publishedAt": "Thu, 31 Dec 2026 09:30:00 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.776Z"
+    },
+    {
+      "id": "jk7roa",
+      "title": "お肉まみれのおせち「肉づくし重」を買ってきたので食べてみたよレビュー",
+      "url": "https://gigazine.net/news/20261231-oniku-osechi/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "肉を多く盛り込んだおせち「肉づくし重」を購入して食べた感想を紹介するレビュー記事です。見た目のボリュームや味、満足感、価格に見合うかどうかが紹介されていると考えられます。従来の伝統的なおせちとは違う、新しい年末年始の食の楽しみ方を提案する内容です。",
+      "publishedAt": "Thu, 31 Dec 2026 18:20:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "ls5uqr",
+      "title": "ChromeにもFirefoxにも依存しないブラウザ「Ladybird」のWindows版がついに登場したので使ってみた、BlinkでもGeckoでもない独自エンジン採用ブラウザ",
+      "url": "https://gigazine.net/news/20261231-ladybird-windows/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "独自エンジンを採用したブラウザ「Ladybird」のWindows版が登場しました。ChromeのBlinkにもFirefoxのGeckoにも依存しない点が特徴です。ブラウザエンジンの寡占が進むなかで、第三の選択肢として注目されます。記事は実際に使った印象を紹介しているようですが、詳しい互換性や性能はタイトルからは分かりません。",
+      "publishedAt": "Thu, 31 Dec 2026 17:49:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "v0eteb",
+      "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "筑波大学の学園祭を支えた生配信インフラの構成を詳しく解説する記事です。学生団体「雙峰祭」の取り組みと思われます。大規模イベントの配信では安定性や負荷対策が重要で、その設計や運用の工夫が紹介されていると考えられます。学生主体のイベント運営における技術事例として参考になりそうです。",
+      "publishedAt": "Thu, 31 Dec 2026 08:38:19 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
+    },
+    {
+      "id": "qckrun",
+      "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
+      "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "IT備品の交換や貸与を、iPadで受け取るだけで完了する仕組みを作った事例です。Slackのワークフロー、Notion、AWS Lambdaを組み合わせて実現しています。手作業の管理や受け渡し手続きを省力化し、情シス業務の負担を減らす狙いがあると考えられます。既存のSaaSを連携させる実践例として参考になります。",
+      "publishedAt": "Thu, 31 Dec 2026 08:30:48 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
+    },
+    {
+      "id": "u5m8z6",
+      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "2026年にはオンプレミスで動かすLLMが実務で使える水準に達した、という主張の記事です。モデルの性能向上や軽量化、推論環境の進歩が背景にあると考えられます。機密情報の扱いやコスト管理の面で、クラウドAPIに頼らない選択肢が現実的になることが示唆されます。導入の具体的な条件や課題は本文での確認が必要です。",
+      "publishedAt": "Thu, 31 Dec 2026 08:23:38 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
+    },
+    {
+      "id": "shfmni",
+      "title": "mise が便利だからみんなで使おう",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "開発ツール管理ツール「mise」の利便性を紹介し、チームでの利用を勧める記事です。miseは言語ランタイムのバージョン管理や環境変数、タスク実行をまとめて扱えるツールとして知られています。チーム全体で使えば環境構築の手間や差異を減らせる点が利点と考えられます。",
+      "publishedAt": "Thu, 31 Dec 2026 07:42:46 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
+    },
+    {
+      "id": "6ost5s",
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "url": "https://gigazine.net/news/20261231-crawl4ai/",
+      "source": "Gigazine",
+      "category": "IT",
+      "summary": "AIエージェント向けのスクレイピングとデータ抽出をセルフホストできる無料ツール「Crawl4AI」の紹介です。クラウド版ではページの変更監視、Googleマップ情報の取得、人物や企業の調査、有名サイトの検索にも対応するとのことです。LLMに渡すためのWebデータ収集を手軽にする点が魅力です。利用時は対象サイトの規約や法的配慮も必要になります。",
+      "publishedAt": "Thu, 31 Dec 2026 15:00:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.381Z"
+    },
+    {
+      "id": "ev0fjl",
+      "title": "大学生エンジニアが2026年を振り返った",
+      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+      "source": "Zenn",
+      "category": "プログラミング",
+      "summary": "大学生エンジニアが2026年の活動や学びを振り返る個人の記事です。開発経験、技術的な成長、今後の目標などが語られていると考えられます。同世代の学生エンジニアにとって、学び方やキャリア形成の参考になりそうです。",
+      "publishedAt": "Thu, 31 Dec 2026 04:23:24 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
+    },
+    {
+      "id": "50hdn0",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
       "source": "ITmedia NEWS",
       "category": "IT",
-      "summary": "AI企業Gensparkが出したPC向けの新デバイスを試用したレビュー記事です。PC作業中にAIを開いて文章を入力する手間を、ボタン操作と音声入力で減らせるかを検証しています。AIの利用を専用ハードで手軽にする試みで、作業の流れを妨げずに使えるかが焦点です。AI活用の入り口を変える製品として注目されます。",
-      "publishedAt": "Thu, 31 Dec 2026 10:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:23.727Z"
+      "summary": "ChatGPTとGoogle検索のどちらで調べると学習効果が高いかを、8日間の実験で比べた研究が紹介されています。生成AIは手早く答えを得られる一方、自ら考える過程が減り理解が浅くなる可能性も議論されています。結果の詳細はタイトルからは分かりませんが、教育現場やAIの学習利用のあり方を考える材料になります。",
+      "publishedAt": "Thu, 31 Dec 2026 12:00:00 +0900",
+      "scrapedAt": "2027-01-01T02:34:17.897Z"
     },
     {
-      "id": "rupc1g",
-      "title": "iPhoneと同等の薄さでMagSafe対応なので背面にピタッと磁石でくっつく5000mAhの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」を使ってみた",
-      "url": "https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "CIOの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」のレビューです。容量は5000mAhで、iPhoneと同等の薄さに加え、MagSafe対応のため背面に磁石でぴたっと取り付けられます。半固体電池の採用により安全性への配慮もうかがえます。携帯性を重視する人に向く製品として、使い勝手が試されています。",
-      "publishedAt": "Thu, 31 Dec 2026 09:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "v40f06",
-      "title": "水筒は思い切って極少サイズ。「重いから置いていこ」が一切なくなった",
-      "url": "https://www.gizmodo.jp/article/hydroflask-microhydro-bestbuy-review/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "ハイドロフラスクの極小サイズの水筒を使ったレビューです。大きくて重い水筒は「重いから置いていこう」となりがちですが、小型なら気軽に持ち歩けるという利点が語られています。携帯性を優先することで、水分補給の習慣が続きやすくなるという視点です。容量とのトレードオフはありますが、日常使いの選択肢として紹介されています。",
-      "publishedAt": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "on176n",
-      "title": "歯止めを3つ足しても素通りした — 同期先の削除で、元データを消さないと決めるまで",
-      "url": "https://zenn.dev/umunet/articles/af691d41277d98",
+      "id": "gj54vh",
+      "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+      "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
       "source": "Zenn",
       "category": "プログラミング",
-      "summary": "同期先のデータを削除する際に、元データまで消してしまう事故をどう防ぐかを扱った技術記事です。安全のための歯止めを3つ追加しても問題をすり抜けたため、最終的に「同期先の削除では元データを消さない」という設計方針に至った経緯が書かれているようです。防御策を重ねるより、危険な操作自体を設計で排除する重要性を示唆しています。",
-      "publishedAt": "Wed, 30 Dec 2026 23:00:06 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.013Z"
-    },
-    {
-      "id": "483c38",
-      "title": "泥を体に塗ってカモフラージュする新種のクモが日本の妖怪にちなんで「泥田坊」と名付けられる",
-      "url": "https://gigazine.net/news/20261231-cryptothele-dorotabo-spider/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "泥を体に塗って身を隠す習性を持つ新種のクモが発見され、日本の妖怪「泥田坊」にちなんで名付けられました。属名はCryptotheleとされています。カモフラージュ行動が特徴的で、日本文化に由来する命名は学名としても珍しく注目されます。生物の多様性や擬態の研究に資する発見です。",
-      "publishedAt": "Thu, 31 Dec 2026 08:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "m5ttoh",
-      "title": "/goalの完了条件を、件数とミュータントで比べる",
-      "url": "https://zenn.dev/liatris/articles/20261231-goal-stop-condition",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "AIコーディング支援などの「/goal」機能における完了条件の設定を、件数とミュータントという2つの基準で比較した技術記事です。件数は成果物の数で終了を判断し、ミュータントはテストの検出力を試す変異テストの考え方を指すとみられます。どちらが品質確保や自動化の終了判定に有効かを検証していると考えられます。",
-      "publishedAt": "Wed, 30 Dec 2026 22:00:06 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.013Z"
-    },
-    {
-      "id": "1lpbwo",
-      "title": "どうした、Nothing…シースルーでなく光らないPhone (4c)",
-      "url": "https://www.gizmodo.jp/article/nothing-phone-4c/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "Nothingの新スマートフォン「Phone (4c)」を紹介する記事です。同社の特徴だったシースルーのデザインや背面の発光機能がなく、従来のイメージとは異なるため、タイトルには戸惑いも表れています。低価格帯や量販向けの方向性に変えた可能性があり、ブランドの個性が薄れるかが論点です。",
-      "publishedAt": "Wed, 30 Dec 2026 22:00:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "vuugdb",
-      "title": "月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画",
-      "url": "https://gigazine.net/news/20261230-spacex-lunarlink/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "SpaceXが月と地球を結ぶ通信ネットワーク「LunarLink」を計画していると報じる記事です。月面活動や探査機、将来の有人ミッションに向けた通信インフラを整える構想とみられます。Starlinkで培った衛星通信の経験を月に広げる試みで、月開発の拠点づくりに影響する可能性があります。",
-      "publishedAt": "Wed, 30 Dec 2026 23:40:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "81cflr",
-      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-      "url": "https://gigazine.net/news/20261230-open-notebook/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "「Open Notebook」は、GoogleのNotebookLMに似たノート・資料整理環境を、好みのAIモデルを使ってローカルに構築できるオープンソースツールです。無料で使え、データを手元で管理できるためプライバシー面の利点があると考えられます。クラウドサービスへの依存を避けたい個人や企業にとって、有力な選択肢になりそうです。(タイトルからの推測を含みます)",
-      "publishedAt": "Wed, 30 Dec 2026 23:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "k88sbh",
-      "title": "開発環境現状確認 2026/12",
-      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "ZennのSmartCamp関連記事で、2026年12月時点の開発環境の現状をまとめた内容とみられます。使用しているツールやエディタ、AI支援などの構成を振り返る記録と推測されます。開発環境は変化が速いため、定期的な棚卸しは他の開発者の参考になります。(タイトルのみからの推測です)",
-      "publishedAt": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.013Z"
-    },
-    {
-      "id": "jbajh7",
-      "title": "高さ300メートル。非常識にもほどがあるジェットコースターが計画中",
-      "url": "https://www.gizmodo.jp/article/2612-megalodon-roller-coaster-305m/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "高さ300メートル級(記事URLでは305m)の巨大ジェットコースター「Megalodon」が計画されていると報じられています。実現すれば世界最高クラスの規模となり、話題性の高い施設になりそうです。一方で、安全性や建設コスト、実現可能性が課題になると考えられます。",
-      "publishedAt": "Wed, 30 Dec 2026 13:00:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "7ah7hq",
-      "title": "アプリも、アカウント登録も不要。URLを開いてヒューマノイドをつつき放題です",
-      "url": "https://www.gizmodo.jp/article/2612-highlanders-humanoid-browser-demo/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "アプリのインストールやアカウント登録なしに、URLを開くだけでブラウザ上のヒューマノイドをつついて遊べるデモが紹介されています。物理シミュレーションの手軽な体験として、ロボット技術への関心を広げる狙いがあるとみられます。気軽に試せる点が魅力です。",
-      "publishedAt": "Wed, 30 Dec 2026 12:30:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "ssfg0v",
-      "title": "【あと2日】Orca echoの通常プロファイル版変換キットが激安すぎて不安になる",
-      "url": "https://www.gizmodo.jp/article/2days-left-orca-echo-normal-profile/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "Orca echoの通常プロファイル版変換キットが、販売終了まであと2日というタイミングで激安価格になっていると紹介されています。価格が安すぎて不安になるほどという筆者の感想が示されています。購入を検討する人に向けた、期間限定セールの告知記事です。",
-      "publishedAt": "Wed, 30 Dec 2026 12:00:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "thv4cm",
-      "title": "いま最も安くグラセフ6を遊ぶ方法。PlayStation Portalは、ただ1点を除いて最高だ",
-      "url": "https://www.gizmodo.jp/article/playstation-portal-gta6-cloud-gaming-review/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "PlayStation Portalでクラウドゲーミングを使い、GTA6を比較的安く遊ぶ方法を紹介するレビューです。タイトルからは、ただ1点を除いて高く評価されていることがわかりますが、その欠点の詳細は不明です。専用機を買わずに最新大作を遊ぶ手段として注目されそうです。",
-      "publishedAt": "Wed, 30 Dec 2026 11:30:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "jej1id",
-      "title": "オープンイヤーでこんなに低音出るの？ Nothingのイヤホン、今さらながら気に入ってます",
-      "url": "https://www.gizmodo.jp/article/2612-nothing-ear-open-review/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "Nothingのオープンイヤー型イヤホン「Ear (open)」のレビューで、低音の出方に驚いたという内容です。開放型は低音が弱くなりがちですが、予想以上の迫力があると評価されています。発売から時間が経っても魅力が色あせないという筆者の感想です。",
-      "publishedAt": "Wed, 30 Dec 2026 11:00:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "5o0ujv",
-      "title": "見た目で選んで正解。つけている感覚がないくらい軽いfinal PORTA",
-      "url": "https://www.gizmodo.jp/article/2612-final-porta-review/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "final PORTAは、見た目で選んで正解だったと評されるイヤホンまたはヘッドホンで、つけていることを忘れるほど軽い装着感が特徴です。長時間の使用でも負担が少ないことが利点とみられます。デザインと快適性を重視する人に向けたレビューです。",
-      "publishedAt": "Wed, 30 Dec 2026 10:00:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "4l1peo",
-      "title": "ド迫力！SpaceXの忘年会、余興は人型ロボットのガチバトル",
-      "url": "https://www.gizmodo.jp/article/2612-spacex-humanoid-robot-battle/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "SpaceXの忘年会で、余興として人型ロボット同士の本格的な対戦が行われたと伝えられています。ロボット技術の進歩を象徴する迫力ある催しだったようです。ロボット格闘が娯楽として成立し始めていることをうかがわせます。",
-      "publishedAt": "Wed, 30 Dec 2026 09:30:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "etlnxn",
-      "title": "EVで長距離帰省、普段は意識しない「帰省先の充電」　横浜⇔岡山の往復で実感した自宅充電の価値",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "EVで横浜と岡山を往復した長距離帰省の体験記です。普段は意識しない帰省先での充電環境の重要性や、自宅充電のありがたさを実感した内容とみられます。EVの長距離移動では充電インフラの把握と計画が課題であることを示しています。",
-      "publishedAt": "Wed, 30 Dec 2026 18:06:58 +0900",
-      "scrapedAt": "2026-12-31T02:22:23.727Z"
-    },
-    {
-      "id": "i6nq9v",
-      "title": "AmazonのKindleストア・Apple Books・Google Playブックスで電子書籍を販売するための手順をまとめてみた、どのストアのUI・UXが優れているのか？",
-      "url": "https://gigazine.net/news/20261230-ebook-store/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "電子書籍をAmazonのKindleストア、Apple Books、Google Playブックスで販売するための手順を比較した記事とみられます。各ストアの登録手続き、原稿のアップロード方法、管理画面の使いやすさなどを検証し、UI・UXの優劣を論じていると考えられます。個人出版や同人作家が販売先を選ぶ際の参考になる内容です。なお、タイトルから推測した要約であり、詳細は本文の確認が必要です。",
-      "publishedAt": "Wed, 30 Dec 2026 18:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "n0vm7m",
-      "title": "求む、理工系。宇宙飛行士の先生、つくばで募集中。年収350万円〜700万円",
-      "url": "https://www.gizmodo.jp/article/2612-tsukuba-astronaut-trainer-jobs/",
-      "source": "GIZMODO Japan",
-      "category": "ガジェット",
-      "summary": "つくば市で、宇宙飛行士の訓練を担当する指導者(教官)の求人が出ているという記事とみられます。理工系の人材が対象で、年収は350万〜700万円と示されています。つくばにはJAXAの施設があり、有人宇宙活動を支える人材の需要が背景にあると考えられます。宇宙分野でのキャリアを目指す人には注目の募集です。",
-      "publishedAt": "Wed, 30 Dec 2026 09:00:00 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.493Z"
-    },
-    {
-      "id": "qtdj7e",
-      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
-      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "ある開発プロジェクトのバックエンドについて、データベース(PostgreSQL)の設計や運用を振り返る技術記事とみられます。シリーズ第1回としてDB編を扱い、設計上の判断、つまずいた点、改善案などが整理されていると推測されます。同様の開発を行うエンジニアにとって教訓になる内容です。",
-      "publishedAt": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.013Z"
-    },
-    {
-      "id": "rff4kn",
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "Googleが不正アクセスを受け、「Gemini 4 Hydrogen」と「Gemini 4 Carbon」というモデルのコードが流出したと報じる記事です。事実であれば、AIモデルの機密管理やセキュリティ体制への懸念が高まります。競合への情報流出や悪用のリスクも論点になりそうです。ただしタイトルのみからの推測で、被害の範囲や原因は本文の確認が必要です。",
-      "publishedAt": "Wed, 30 Dec 2026 16:35:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "64gwez",
-      "title": "LaTeX 論文のたった数文字の改行 (Runt Line) を許さない",
-      "url": "https://zenn.dev/shunk031/articles/latex-runt-line",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "LaTeXで論文を書く際、段落末の行に数文字だけが残る「Runt Line」を解消する方法を扱った記事とみられます。見た目の美しさを重視する論文作成で、文言の調整やLaTeXの設定により改行を防ぐ工夫を紹介していると考えられます。体裁にこだわる研究者や学生に役立つ内容です。",
-      "publishedAt": "Wed, 30 Dec 2026 07:33:42 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.013Z"
-    },
-    {
-      "id": "14x9ga",
-      "title": "「安易に動画をLog撮影するのはやめるべき」という主張、その理由とは？",
-      "url": "https://gigazine.net/news/20261230-stop-filming-in-log/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "動画をむやみにLog形式で撮影するのはやめるべきだという主張を紹介する記事とみられます。Log撮影は編集で色調整をする余地が広い反面、色補正の知識や手間が必要で、用途によっては不要または逆効果という理由が挙げられていると推測されます。撮影機材や編集環境に応じた判断が重要だという示唆がありそうです。",
-      "publishedAt": "Wed, 30 Dec 2026 15:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "8var7v",
-      "title": "CYCOMPE 2026 で優勝した話",
-      "url": "https://zenn.dev/risu729/articles/92737987abb92c",
-      "source": "Zenn",
-      "category": "プログラミング",
-      "summary": "「CYCOMPE 2026」というコンテストで優勝した体験を語る記事とみられます。大会の内容、準備や対策、取り組み方、得られた学びなどが書かれていると考えられます。名称からはセキュリティやプログラミング系の競技会が想像されますが、詳細は本文の確認が必要です。同分野を目指す人の参考になりそうです。",
-      "publishedAt": "Wed, 30 Dec 2026 05:45:50 GMT",
-      "scrapedAt": "2026-12-31T02:22:23.013Z"
-    },
-    {
-      "id": "tshs8i",
-      "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "ファンがAIを使ってアニメの続きを先に作ってしまう現象と、それに対する業界の向き合い方を論じる記事です。海賊版とは異なり二次創作的な性格もあるため、著作権や公式作品との線引きが難しい問題だとされています。公式の収益や作品の価値を損なう恐れがある一方、ファン活動の側面もあります。権利者側の対応やルール作りが今後の課題になりそうです。",
-      "publishedAt": "Wed, 30 Dec 2026 14:12:48 +0900",
-      "scrapedAt": "2026-12-31T02:22:23.727Z"
-    },
-    {
-      "id": "smruc2",
-      "title": "ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる",
-      "url": "https://gigazine.net/news/20261230-several-short-walks-blood-sugar/",
-      "source": "Gigazine",
-      "category": "IT",
-      "summary": "ウォーキングを一度にまとめて行う場合と、複数回に分けて行う場合とで、血糖値への影響が異なることを紹介する研究記事とみられます。短い散歩を分割して行うほうが血糖値管理に有利かもしれないという内容が示唆されます。糖尿病予防や健康習慣の工夫に関わる話題です。ただし具体的な結果は本文の確認が必要です。",
-      "publishedAt": "Wed, 30 Dec 2026 12:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:22.959Z"
-    },
-    {
-      "id": "r936d5",
-      "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
-      "source": "ITmedia NEWS",
-      "category": "IT",
-      "summary": "ドイツの大学が、パスキーに対応する103サイトを検証したところ、安全基準をすべて満たすサイトは1つもなかったと報じる記事です。原因は技術そのものではなく、各サイト側の実装にあるとされています。パスキーはフィッシング対策として普及が進んでいますが、実装次第で安全性が損なわれる点を示しています。事業者には実装の見直しが求められそうです。",
-      "publishedAt": "Wed, 30 Dec 2026 12:00:00 +0900",
-      "scrapedAt": "2026-12-31T02:22:23.727Z"
+      "summary": "2027年に来るとされる「Agent Swarm」、つまり複数のAIエージェントが協調して働く方式を使い、OSSを作った体験談です。メッセージボードを介してエージェント同士が連携する構成と推測されます。マルチエージェント開発の可能性や課題を知る実践例として興味深い内容です。",
+      "publishedAt": "Thu, 31 Dec 2026 02:57:49 GMT",
+      "scrapedAt": "2027-01-01T02:34:17.464Z"
     }
   ],
-  "dailySummary": "今日はAI関連の話題が目立ちました。GoogleのGemini 4系モデルのコードが不正アクセスで流出したとの報道は、AI開発資産のセキュリティへの関心を高めています。一方で、AIにコードレビューを任せる設計、AGENTS.mdの活用、プログラマの将来を巡る議論、アニメの続きをAIで作るファン活動への対応など、開発や創作の現場にAIが浸透する様子が多く取り上げられました。また、Open NotebookやGensparkの新デバイス、常駐型AIエージェントといった、AIをより身近に使うツールや使い方の紹介も目立ちます。セキュリティ面では、ポスト量子暗号に関する米政府の声明や、パスキー対応103サイトで安全基準を満たすものがゼロだったという調査も注目されました。そのほか、SpaceXの月通信網「LunarLink」や人型ロボット、300メートル級のジェットコースター、泥田坊と名付けられた新種のクモ、Nothing製品やモバイルバッテリーのレビューなど、宇宙・ガジェット・生活系の話題も並びました。",
-  "generatedAt": "2026-12-31T02:23:21.874Z"
+  "dailySummary": "今日は、生成AIが仕事や開発、生活にどう入り込むかを扱う話題が目立ちました。「手を動かすこと」の価値の変化、エンジニア不要論、AIエージェントの記憶基盤や自己改善設計、Agent SwarmでのOSS開発、オンプレミスLLMの実用化などが並び、ChatGPTやClaudeへの課金をベストバイとする声もあって、AIが個人の道具として定着しつつあることがうかがえます。一方で、AIの進展で弱体化した現行暗号を米NSAなど5機関が名指しし、耐量子暗号への移行を前倒しするという報道がありました。依存関係の脆弱性スキャナなど、セキュリティ面の動きも目を引きます。ほかにも、Apple Silicon上でLinuxやWindowsを動かす試みや、独自エンジンのブラウザLadybirdのWindows版登場など、技術面で注目の話題がありました。また、Snapchatの未成年安全をめぐる和解や、年始らしいゲーム・ガジェット・おせちのレビュー記事も並びました。",
+  "generatedAt": "2027-01-01T02:35:12.778Z"
 }
